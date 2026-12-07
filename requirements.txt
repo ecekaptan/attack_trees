@@ -1,0 +1,21 @@
+# Attack trees that argue back — Python dependencies
+#   pip install -r requirements.txt
+# Python 3.10+ recommended. Everything else the code uses (json, re, csv, argparse,
+# glob, subprocess, concurrent.futures, collections) is in the standard library.
+
+# LLM client — OpenRouter is called through the OpenAI SDK (llm.py).
+openai>=1.40
+
+# TF-IDF retrieval and echo/memorisation check (corpus.py, analysis.py).
+scikit-learn>=1.4
+
+# HTML source parsing, e.g. court records / press releases (corpus.py).
+beautifulsoup4>=4.12
+
+# PDF text extraction fallback. The code prefers the `pdftotext` CLI (poppler) and
+# falls back to pdfplumber only if that is unavailable or fails (corpus.py).
+pdfplumber>=0.11
+
+# OPTIONAL — only needed to render screenshots of the interactive viewer.
+# Install separately if you want it:  pip install playwright && playwright install chromium
+# playwright>=1.44

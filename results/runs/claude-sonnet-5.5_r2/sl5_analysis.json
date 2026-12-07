@@ -1,0 +1,100 @@
+{
+  "attack_sets": 100,
+  "residual_attack_sets": 3,
+  "root_reachable_with_sl5": true,
+  "residual_examples": [
+    [
+      "Elicit sensitive training data or secrets from the model via crafted prompts."
+    ],
+    [
+      "Compel the operator or host-country providers to hand over data through lawful-access demands."
+    ],
+    [
+      "Obtain high-volume inference API access through many fronted or fake customer accounts.",
+      "Evade rate limits and anomaly detection by distributing queries over time and accounts."
+    ]
+  ],
+  "leaves_without_any_control": [
+    "N74",
+    "N77",
+    "N82",
+    "N83",
+    "N98"
+  ],
+  "control_importance": [
+    {
+      "control_id": "AC-3(2)",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "IA-5",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SC-7",
+      "attack_sets_opened_if_removed": 1
+    }
+  ],
+  "greedy_min_control_set": [
+    {
+      "control_id": "AC-3(2)",
+      "newly_blocked": 32
+    },
+    {
+      "control_id": "SC-7(21)",
+      "newly_blocked": 18
+    },
+    {
+      "control_id": "SR-10",
+      "newly_blocked": 9
+    },
+    {
+      "control_id": "PE-2(3)",
+      "newly_blocked": 8
+    },
+    {
+      "control_id": "CM-7(5)",
+      "newly_blocked": 7
+    },
+    {
+      "control_id": "IA-5",
+      "newly_blocked": 5
+    },
+    {
+      "control_id": "AC-4(15)",
+      "newly_blocked": 5
+    },
+    {
+      "control_id": "SC-8(5)",
+      "newly_blocked": 3
+    },
+    {
+      "control_id": "SC-49",
+      "newly_blocked": 3
+    },
+    {
+      "control_id": "SC-7",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SR-9",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SI-7(10)",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "SC-7(10)",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "PS-3",
+      "newly_blocked": 1
+    }
+  ],
+  "branches_still_reachable": [
+    "Bypassing primary security system altogether",
+    "AI-specific attack vectors"
+  ]
+}

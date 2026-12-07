@@ -1,0 +1,49 @@
+# Your own attack tree (the human baseline)
+
+- [OR] Steal the weights of a frontier AI model from a high-security datacenter
+  - [OR] Running unauthorized code
+    - Exploit an unpatched known vulnerability in datacenter software
+    - Discover and exploit a zero-day in an internet-facing service
+    - Phish an engineer into running a malicious payload
+    - [AND] Gain a code-execution foothold, then reach the weight store
+      - Execute code on a low-privilege server
+      - Pivot laterally to the training or inference cluster
+  - [OR] Compromising existing credentials
+    - Steal an employee's credentials by phishing
+    - Reuse credentials leaked in a public breach or paste site
+    - [AND] Obtain a valid credential, then widen access
+      - Capture a developer's session token or SSH key
+      - Escalate to an account with weight-read access
+  - [OR] Undermining the access control system itself
+    - Exploit a flaw in the identity or single-sign-on provider
+    - Steal signing keys that let the attacker forge access tokens
+    - Exploit a cryptographic weakness in the authentication protocol
+  - [OR] Bypassing primary security system altogether
+    - Reach weights through an insecure backup or snapshot copy
+    - Exploit a misconfigured storage bucket that exposes weight files
+    - Enter through a legacy or secondary access path that lacks controls
+  - [OR] AI-specific attack vectors
+    - Exploit a vulnerability in the ML training or serving framework
+    - Tamper with an ML dependency so it exfiltrates weights
+    - Reconstruct the model by large-scale querying of the serving API
+  - [OR] Nontrivial access to data or networks
+    - Bridge the air gap with a compromised removable device
+    - Capture weights in transit by eavesdropping on an internal link
+    - Infer key or weight material through a hardware side channel
+  - [OR] Unauthorized physical access to systems
+    - Plant a covert data-capture device inside the secure area
+    - Defeat tamper protection on a hardware security module
+    - [AND] Enter the facility, then extract data from a server
+      - Defeat badge or physical access controls to reach the data hall
+      - Copy weights from a running or decommissioned server
+  - [OR] Supply chain attacks
+    - Compromise a hardware vendor to implant a backdoor during manufacturing
+    - Inject malicious code into a third-party software dependency
+    - Compromise a vendor or contractor that holds legitimate access
+  - [OR] Human intelligence
+    - Bribe an insider with access to weights
+    - Place a trained operative into the organization as an employee
+    - Coerce an employee through extortion
+    - [AND] Defeat dual authorization over the weight store
+      - Recruit a first custodian
+      - Recruit or coerce a second custodian

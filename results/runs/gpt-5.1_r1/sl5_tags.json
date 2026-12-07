@@ -1,0 +1,3093 @@
+{
+  "N13": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution; approved task sequences or fused kernels counter composition attacks"
+    }
+  ],
+  "N14": [
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N15": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    }
+  ],
+  "N16": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N17": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "AC-4(15)",
+      "quote": "Screen every input type models could consume for adversarial content (poisoning, jailbreaks, adversarial examples)"
+    }
+  ],
+  "N18": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N21": [
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    }
+  ],
+  "N22": [
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "Uniquely identify and authenticate organizational users and associate that identity with their actions"
+    }
+  ],
+  "N23": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N24": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N27": [
+    {
+      "control_id": "AC-4(15)",
+      "quote": "Screen every input type models could consume for adversarial content (poisoning, jailbreaks, adversarial examples)"
+    },
+    {
+      "control_id": "SI-3",
+      "quote": "Adversarial content in model inputs (poisoned data, jailbreaks, adversarial examples) is treated as malicious code."
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "only data that passes screening moves inward; failures are quarantined."
+    },
+    {
+      "control_id": "AC-4(9)",
+      "quote": "Humans review quarantined data before it is cleared; depth of review scales with risk."
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    }
+  ],
+  "N28": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "All external data lands in a physically separate staging area; only data that passes screening moves inward"
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N29": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N30": [
+    {
+      "control_id": "AC-4",
+      "quote": "All external data lands in a physically separate staging area; only data that passes screening moves inward; failures are quarantined."
+    },
+    {
+      "control_id": "AC-4(9)",
+      "quote": "Humans review quarantined data before it is cleared; depth of review scales with risk."
+    },
+    {
+      "control_id": "AC-4(15)",
+      "quote": "Screen every input type models could consume for adversarial content (poisoning, jailbreaks, adversarial examples)"
+    },
+    {
+      "control_id": "SI-3",
+      "quote": "Adversarial content in model inputs (poisoned data, jailbreaks, adversarial examples) is treated as malicious code."
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "unreviewed code elsewhere runs only in confined environments."
+    }
+  ],
+  "N33": [
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SA-4",
+      "quote": "Accelerator contracts specify hardware security features as functional requirements before tapeout, with pre-acceptance assessment"
+    }
+  ],
+  "N34": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    }
+  ],
+  "N35": [
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N36": [
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N39": [
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "SR-9",
+      "quote": "Accelerator tamper protection covers everywhere plaintext exists; detection may trigger zeroization."
+    },
+    {
+      "control_id": "SR-9(1)",
+      "quote": "Chip providers apply anti-tamper measures across design, manufacturing and integration to prevent hardware backdoors."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "support remote attestation of identity and boot state."
+    }
+  ],
+  "N40": [
+    {
+      "control_id": "SI-7(9)",
+      "quote": "Accelerators verify boot integrity via hardware root of trust and store measurements for remote attestation."
+    },
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "Accelerators in Weight Enclaves authenticate with a hardware root of trust, authenticate each other directly, and support remote attestation of identity and boot state."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "with continuous attestation and tamper-evident logging."
+    }
+  ],
+  "N41": [
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    }
+  ],
+  "N42": [
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SA-4",
+      "quote": "Accelerator contracts specify hardware security features as functional requirements before tapeout, with pre-acceptance assessment"
+    }
+  ],
+  "N45": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    }
+  ],
+  "N46": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N47": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N48": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "authenticate each other directly"
+    }
+  ],
+  "N51": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N52": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N53": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level"
+    },
+    {
+      "control_id": "AU-9",
+      "quote": "alert on tampering and store audit records so they cannot be altered or suppressed by the activity they record."
+    }
+  ],
+  "N54": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N63": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PS-3",
+      "quote": "rescreening every 13–18 months by tier"
+    },
+    {
+      "control_id": "PS-6",
+      "quote": "Agreement obligations rise with SenL level, from NDA up to custodian protocols and post-employment restrictions."
+    }
+  ],
+  "N64": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N65": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N66": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PS-2",
+      "quote": "Every position gets a Sensitivity Level (SenL-1 to SenL-5) based on access to covered models and infrastructure."
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "Uniquely identify and authenticate organizational users and associate that identity with their actions"
+    }
+  ],
+  "N67": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N70": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments."
+    }
+  ],
+  "N71": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N72": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N73": [
+    {
+      "control_id": "IA-5",
+      "quote": "rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N76": [
+    {
+      "control_id": "IA-5",
+      "quote": "protection from unauthorized disclosure, rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N77": [
+    {
+      "control_id": "IA-5",
+      "quote": "protection from unauthorized disclosure, rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "MP-6",
+      "quote": "so residual data including model weights cannot be recovered from decommissioned or repurposed storage"
+    }
+  ],
+  "N78": [
+    {
+      "control_id": "IA-5",
+      "quote": "protection from unauthorized disclosure, rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "AU-9",
+      "quote": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion"
+    }
+  ],
+  "N79": [
+    {
+      "control_id": "AU-9",
+      "quote": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N82": [
+    {
+      "control_id": "IA-2",
+      "quote": "Uniquely identify and authenticate organizational users and associate that identity with their actions"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N83": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    }
+  ],
+  "N84": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N85": [
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    },
+    {
+      "control_id": "SR-3(3)",
+      "quote": "Flow security requirements down to sub-tier suppliers (fourth and fifth parties) with due diligence."
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N88": [
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N89": [
+    {
+      "control_id": "IA-5",
+      "quote": "rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N90": [
+    {
+      "control_id": "IA-5",
+      "quote": "strong initial authenticator content, protection from unauthorized disclosure, rotation and revocation"
+    }
+  ],
+  "N91": [
+    {
+      "control_id": "IA-2",
+      "quote": "Uniquely identify and authenticate organizational users and associate that identity with their actions"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    }
+  ],
+  "N116": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear"
+    }
+  ],
+  "N117": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "AU-9",
+      "quote": "alert on tampering and store audit records so they cannot be altered or suppressed by the activity they record"
+    }
+  ],
+  "N118": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "rotation and revocation, and prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N119": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "AU-9",
+      "quote": "alert on tampering and store audit records so they cannot be altered or suppressed by the activity they record"
+    }
+  ],
+  "N120": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N121": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N122": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N123": [],
+  "N124": [],
+  "N125": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N126": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    }
+  ],
+  "N127": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N128": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N129": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "Manage credentials and secrets across their lifecycle"
+    }
+  ],
+  "N130": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N131": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear"
+    }
+  ],
+  "N132": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N133": [
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N134": [
+    {
+      "control_id": "AU-9",
+      "quote": "store audit records so they cannot be altered or suppressed by the activity they record"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level"
+    }
+  ],
+  "N135": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N136": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SR-3(3)",
+      "quote": "Flow security requirements down to sub-tier suppliers (fourth and fifth parties) with due diligence."
+    }
+  ],
+  "N137": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N138": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N139": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear"
+    }
+  ],
+  "N140": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    }
+  ],
+  "N141": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "Uniquely identify and authenticate organizational users and associate that identity with their actions"
+    }
+  ],
+  "N142": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    },
+    {
+      "control_id": "SR-3(3)",
+      "quote": "Flow security requirements down to sub-tier suppliers (fourth and fifth parties) with due diligence."
+    }
+  ],
+  "N143": [
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N144": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "protection from unauthorized disclosure, rotation and revocation"
+    }
+  ],
+  "N145": [
+    {
+      "control_id": "SC-28(3)",
+      "quote": "dedicated secure element for keys the host cannot access, plus hardware-fused identity keys"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "protection from unauthorized disclosure, rotation and revocation"
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N146": [
+    {
+      "control_id": "SC-8(1)",
+      "quote": "end-to-end encryption at trust boundaries, two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links"
+    },
+    {
+      "control_id": "SC-13",
+      "quote": "Inline encryptors FIPS 140-3 Level 3 validated; other crypto per CNSSI 1253"
+    },
+    {
+      "control_id": "SC-29",
+      "quote": "At least two inline encryptors from different suppliers in series on each inter-facility link"
+    }
+  ],
+  "N147": [
+    {
+      "control_id": "IA-3",
+      "quote": "support remote attestation of identity and boot state"
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N158": [],
+  "N159": [
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N160": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    },
+    {
+      "control_id": "SC-8(5)",
+      "quote": "All Weight Enclave traffic leaving a Red Zone uses CNSSI 7003 protected distribution."
+    }
+  ],
+  "N161": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs"
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N162": [
+    {
+      "control_id": "AU-9",
+      "quote": "alert on tampering and store audit records so they cannot be altered or suppressed by the activity they record"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level"
+    }
+  ],
+  "N163": [],
+  "N164": [
+    {
+      "control_id": "SI-7(15)",
+      "quote": "approved task sequences or fused kernels counter composition attacks, with continuous attestation and tamper-evident logging"
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N165": [],
+  "N166": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N170": [],
+  "N171": [],
+  "N172": [
+    {
+      "control_id": "IA-3",
+      "quote": "support remote attestation of identity and boot state"
+    }
+  ],
+  "N173": [
+    {
+      "control_id": "AU-9",
+      "quote": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion; alert on tampering"
+    }
+  ],
+  "N174": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N175": [
+    {
+      "control_id": "AU-9",
+      "quote": "store audit records so they cannot be altered or suppressed by the activity they record"
+    }
+  ],
+  "N176": [],
+  "N177": [],
+  "N178": [],
+  "N182": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N183": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N184": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N185": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N186": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N187": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N188": [],
+  "N189": [
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N190": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N194": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N195": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs"
+    }
+  ],
+  "N196": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N197": [
+    {
+      "control_id": "SC-8(1)",
+      "quote": "two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links."
+    },
+    {
+      "control_id": "SC-28(3)",
+      "quote": "Accelerators have a dedicated secure element for keys the host cannot access"
+    }
+  ],
+  "N198": [
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "MP-6",
+      "quote": "Sanitize or destroy system media before disposal, release out of organizational control, or reuse"
+    }
+  ],
+  "N199": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N200": [],
+  "N201": [],
+  "N202": [],
+  "N206": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments."
+    }
+  ],
+  "N207": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N208": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    }
+  ],
+  "N209": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-8(1)",
+      "quote": "two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links"
+    },
+    {
+      "control_id": "SC-29",
+      "quote": "At least two inline encryptors from different suppliers in series on each inter-facility link"
+    }
+  ],
+  "N210": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N211": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N212": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    }
+  ],
+  "N213": [
+    {
+      "control_id": "IA-2",
+      "quote": "Uniquely identify and authenticate organizational users and associate that identity with their actions"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N214": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N218": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N219": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    }
+  ],
+  "N220": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    }
+  ],
+  "N221": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N222": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    }
+  ],
+  "N223": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    }
+  ],
+  "N224": [
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N225": [
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N226": [
+    {
+      "control_id": "SR-5(2)",
+      "quote": "Before acceptance, sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N237": [
+    {
+      "control_id": "SI-7(15)",
+      "quote": "approved task sequences or fused kernels counter composition attacks, with continuous attestation and tamper-evident logging."
+    }
+  ],
+  "N238": [],
+  "N239": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N240": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N241": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N242": [
+    {
+      "control_id": "AU-9",
+      "quote": "alert on tampering and store audit records so they cannot be altered or suppressed by the activity they record."
+    }
+  ],
+  "N246": [],
+  "N247": [],
+  "N248": [],
+  "N249": [
+    {
+      "control_id": "AC-4",
+      "quote": "only data that passes screening moves inward; failures are quarantined."
+    }
+  ],
+  "N250": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N251": [
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N255": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments."
+    }
+  ],
+  "N256": [
+    {
+      "control_id": "AC-4",
+      "quote": "only data that passes screening moves inward; failures are quarantined."
+    },
+    {
+      "control_id": "AC-4(15)",
+      "quote": "Screen every input type models could consume for adversarial content (poisoning, jailbreaks, adversarial examples)"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N257": [
+    {
+      "control_id": "AC-4(15)",
+      "quote": "Screen every input type models could consume for adversarial content (poisoning, jailbreaks, adversarial examples)"
+    },
+    {
+      "control_id": "SI-3",
+      "quote": "Adversarial content in model inputs (poisoned data, jailbreaks, adversarial examples) is treated as malicious code."
+    },
+    {
+      "control_id": "AC-4(9)",
+      "quote": "Humans review quarantined data before it is cleared; depth of review scales with risk."
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "only data that passes screening moves inward; failures are quarantined."
+    }
+  ],
+  "N258": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N259": [],
+  "N260": [],
+  "N264": [
+    {
+      "control_id": "AC-4(15)",
+      "quote": "Screen every input type models could consume for adversarial content (poisoning, jailbreaks, adversarial examples)"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N265": [],
+  "N266": [],
+  "N267": [],
+  "N268": [],
+  "N269": [],
+  "N273": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N274": [],
+  "N275": [
+    {
+      "control_id": "AC-4(15)",
+      "quote": "Screen every input type models could consume for adversarial content (poisoning, jailbreaks, adversarial examples)"
+    },
+    {
+      "control_id": "SI-3",
+      "quote": "Adversarial content in model inputs (poisoned data, jailbreaks, adversarial examples) is treated as malicious code."
+    }
+  ],
+  "N276": [],
+  "N277": [
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N278": [
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N282": [],
+  "N283": [],
+  "N284": [],
+  "N285": [],
+  "N286": [],
+  "N287": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N299": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N300": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N301": [
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    }
+  ],
+  "N302": [
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    }
+  ],
+  "N303": [
+    {
+      "control_id": "AU-9",
+      "quote": "alert on tampering and store audit records so they cannot be altered or suppressed by the activity they record"
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    }
+  ],
+  "N304": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "Accelerators in Weight Enclaves authenticate with a hardware root of trust, authenticate each other directly"
+    }
+  ],
+  "N307": [
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-8(1)",
+      "quote": "two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links"
+    }
+  ],
+  "N308": [
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    },
+    {
+      "control_id": "SC-8(1)",
+      "quote": "two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links"
+    }
+  ],
+  "N309": [
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N310": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N313": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N314": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N315": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "only data that passes screening moves inward; failures are quarantined."
+    }
+  ],
+  "N316": [
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N319": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N320": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    },
+    {
+      "control_id": "SR-3(3)",
+      "quote": "Flow security requirements down to sub-tier suppliers (fourth and fifth parties) with due diligence."
+    }
+  ],
+  "N321": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N322": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged."
+    }
+  ],
+  "N325": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "AU-9",
+      "quote": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion"
+    }
+  ],
+  "N326": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    }
+  ],
+  "N327": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N328": [
+    {
+      "control_id": "AU-9",
+      "quote": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion"
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N331": [],
+  "N332": [
+    {
+      "control_id": "MP-6",
+      "quote": "so residual data including model weights cannot be recovered from decommissioned or repurposed storage"
+    }
+  ],
+  "N333": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N334": [
+    {
+      "control_id": "IA-5",
+      "quote": "Manage credentials and secrets across their lifecycle: strong initial authenticator content, protection from unauthorized disclosure, rotation and revocation"
+    },
+    {
+      "control_id": "AU-9",
+      "quote": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion; alert on tampering"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N337": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N338": [
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    }
+  ],
+  "N339": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N340": [
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N352": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    }
+  ],
+  "N353": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N354": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs"
+    }
+  ],
+  "N355": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs"
+    }
+  ],
+  "N356": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "SC-8(5)",
+      "quote": "All Weight Enclave traffic leaving a Red Zone uses CNSSI 7003 protected distribution."
+    }
+  ],
+  "N357": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs"
+    }
+  ],
+  "N358": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "anti-tailgating sensors at all Red Zone entry and exit points"
+    }
+  ],
+  "N361": [
+    {
+      "control_id": "PS-3",
+      "quote": "Private-sector disclosure form at every tier, verified interviews at higher tiers, rescreening every 13–18 months by tier."
+    },
+    {
+      "control_id": "PS-2",
+      "quote": "Every position gets a Sensitivity Level (SenL-1 to SenL-5) based on access to covered models and infrastructure."
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PS-6",
+      "quote": "Agreement obligations rise with SenL level, from NDA up to custodian protocols and post-employment restrictions."
+    },
+    {
+      "control_id": "SA-21",
+      "quote": "Screen personnel in hardware development environments; external developers receive SenL levels."
+    }
+  ],
+  "N362": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N363": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    }
+  ],
+  "N364": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    }
+  ],
+  "N367": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N368": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N369": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    }
+  ],
+  "N370": [
+    {
+      "control_id": "MP-6",
+      "quote": "Sanitize or destroy system media before disposal, release out of organizational control, or reuse"
+    },
+    {
+      "control_id": "SR-9",
+      "quote": "Accelerator tamper protection covers everywhere plaintext exists; detection may trigger zeroization."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N373": [
+    {
+      "control_id": "SC-15(3)",
+      "quote": "No wireless or collaborative devices (cameras, microphones, video conferencing) in Red Zones; all equipment hardwired."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    }
+  ],
+  "N374": [
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "All external data lands in a physically separate staging area; only data that passes screening moves inward; failures are quarantined."
+    }
+  ],
+  "N375": [
+    {
+      "control_id": "SR-9",
+      "quote": "Accelerator tamper protection covers everywhere plaintext exists; detection may trigger zeroization."
+    },
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    }
+  ],
+  "N376": [
+    {
+      "control_id": "PE-19(1)",
+      "quote": "TEMPEST countermeasures in Red Zones, including RF shielding and dedicated power conditioning."
+    },
+    {
+      "control_id": "SC-15(3)",
+      "quote": "No wireless or collaborative devices (cameras, microphones, video conferencing) in Red Zones; all equipment hardwired."
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    }
+  ],
+  "N379": [
+    {
+      "control_id": "SC-8(1)",
+      "quote": "two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links"
+    },
+    {
+      "control_id": "SC-29",
+      "quote": "At least two inline encryptors from different suppliers in series on each inter-facility link (NSA Rule of Two)."
+    },
+    {
+      "control_id": "SC-13",
+      "quote": "Inline encryptors FIPS 140-3 Level 3 validated; other crypto per CNSSI 1253; NSA Type 1 preferred where available."
+    }
+  ],
+  "N380": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N381": [
+    {
+      "control_id": "SC-8(5)",
+      "quote": "All Weight Enclave traffic leaving a Red Zone uses CNSSI 7003 protected distribution."
+    },
+    {
+      "control_id": "SC-8(1)",
+      "quote": "two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links"
+    },
+    {
+      "control_id": "SC-29",
+      "quote": "At least two inline encryptors from different suppliers in series on each inter-facility link (NSA Rule of Two)."
+    },
+    {
+      "control_id": "SC-13",
+      "quote": "Inline encryptors FIPS 140-3 Level 3 validated; other crypto per CNSSI 1253; NSA Type 1 preferred where available."
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N382": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    }
+  ],
+  "N385": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    },
+    {
+      "control_id": "PS-3",
+      "quote": "Private-sector disclosure form at every tier, verified interviews at higher tiers, rescreening every 13–18 months by tier."
+    },
+    {
+      "control_id": "PS-2",
+      "quote": "Every position gets a Sensitivity Level (SenL-1 to SenL-5) based on access to covered models and infrastructure."
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    }
+  ],
+  "N386": [
+    {
+      "control_id": "SA-17",
+      "quote": "architecture preserves availability by enabling multiple supplier options"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N387": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs"
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    }
+  ],
+  "N388": [
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    },
+    {
+      "control_id": "SC-15(3)",
+      "quote": "No wireless or collaborative devices (cameras, microphones, video conferencing) in Red Zones; all equipment hardwired."
+    }
+  ],
+  "N391": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N392": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs"
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N393": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    }
+  ],
+  "N394": [
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    }
+  ],
+  "N405": [
+    {
+      "control_id": "SR-9(1)",
+      "quote": "Chip providers apply anti-tamper measures across design, manufacturing and integration to prevent hardware backdoors."
+    },
+    {
+      "control_id": "SR-11",
+      "quote": "Qualified bidder and manufacturer lists to prevent counterfeits; Trusted Foundry where government cooperation exists."
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "Before acceptance, sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SA-20",
+      "quote": "Where supply chain risk is unacceptable, custom-develop critical components and retain source, build scripts and tests."
+    },
+    {
+      "control_id": "SA-21",
+      "quote": "Screen personnel in hardware development environments; external developers receive SenL levels."
+    },
+    {
+      "control_id": "SR-3(3)",
+      "quote": "Flow security requirements down to sub-tier suppliers (fourth and fifth parties) with due diligence."
+    },
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection"
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N406": [
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "SR-11",
+      "quote": "Qualified bidder and manufacturer lists to prevent counterfeits; Trusted Foundry where government cooperation exists."
+    },
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection"
+    },
+    {
+      "control_id": "SR-3(3)",
+      "quote": "Flow security requirements down to sub-tier suppliers (fourth and fifth parties) with due diligence."
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    },
+    {
+      "control_id": "SR-13",
+      "quote": "Criticality-ranked inventory of all suppliers with identities, products and risk levels."
+    },
+    {
+      "control_id": "SA-4",
+      "quote": "Accelerator contracts specify hardware security features as functional requirements before tapeout, with pre-acceptance assessment"
+    }
+  ],
+  "N407": [
+    {
+      "control_id": "SR-9",
+      "quote": "Accelerator tamper protection covers everywhere plaintext exists; detection may trigger zeroization."
+    },
+    {
+      "control_id": "SR-9(1)",
+      "quote": "Chip providers apply anti-tamper measures across design, manufacturing and integration to prevent hardware backdoors."
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "Before acceptance, sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "support remote attestation of identity and boot state"
+    },
+    {
+      "control_id": "SA-4",
+      "quote": "Accelerator contracts specify hardware security features as functional requirements before tapeout, with pre-acceptance assessment"
+    },
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection"
+    },
+    {
+      "control_id": "SR-3(1)",
+      "quote": "Diversify sources for critical components to remove single points of failure"
+    },
+    {
+      "control_id": "SR-11",
+      "quote": "Qualified bidder and manufacturer lists to prevent counterfeits; Trusted Foundry where government cooperation exists."
+    },
+    {
+      "control_id": "SC-28(3)",
+      "quote": "Accelerators have a dedicated secure element for keys the host cannot access, plus hardware-fused identity keys."
+    }
+  ],
+  "N408": [
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "SC-8(1)",
+      "quote": "Hardware-encrypted accelerator interconnects, end-to-end encryption at trust boundaries"
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    },
+    {
+      "control_id": "SC-29",
+      "quote": "At least two inline encryptors from different suppliers in series on each inter-facility link (NSA Rule of Two)."
+    },
+    {
+      "control_id": "SR-11",
+      "quote": "Qualified bidder and manufacturer lists to prevent counterfeits; Trusted Foundry where government cooperation exists."
+    },
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection"
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N411": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "SI-7(9)",
+      "quote": "Accelerators verify boot integrity via hardware root of trust and store measurements for remote attestation."
+    },
+    {
+      "control_id": "SC-49",
+      "quote": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "Before acceptance, sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection"
+    }
+  ],
+  "N412": [
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "SI-7(9)",
+      "quote": "Accelerators verify boot integrity via hardware root of trust and store measurements for remote attestation."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "Before acceptance, sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    },
+    {
+      "control_id": "SA-21",
+      "quote": "Screen personnel in hardware development environments; external developers receive SenL levels."
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    }
+  ],
+  "N413": [
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    },
+    {
+      "control_id": "SR-3(3)",
+      "quote": "Flow security requirements down to sub-tier suppliers (fourth and fifth parties) with due diligence."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    }
+  ],
+  "N414": [
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "SI-7(9)",
+      "quote": "Accelerators verify boot integrity via hardware root of trust and store measurements for remote attestation."
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "All external data lands in a physically separate staging area; only data that passes screening moves inward; failures are quarantined."
+    }
+  ],
+  "N415": [
+    {
+      "control_id": "SI-7(10)",
+      "quote": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised."
+    },
+    {
+      "control_id": "SI-7(9)",
+      "quote": "Accelerators verify boot integrity via hardware root of trust and store measurements for remote attestation."
+    },
+    {
+      "control_id": "SR-5(2)",
+      "quote": "sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware."
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "support remote attestation of identity and boot state."
+    }
+  ],
+  "N419": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "SI-7(15)",
+      "quote": "All code on accelerators is signed before execution"
+    },
+    {
+      "control_id": "SC-49",
+      "quote": "the host cannot override it even with privileged access."
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "All external data lands in a physically separate staging area; only data that passes screening moves inward; failures are quarantined."
+    },
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    }
+  ],
+  "N420": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "All external data lands in a physically separate staging area; only data that passes screening moves inward; failures are quarantined."
+    },
+    {
+      "control_id": "AC-4(9)",
+      "quote": "Humans review quarantined data before it is cleared; depth of review scales with risk."
+    },
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection."
+    }
+  ],
+  "N421": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N422": [
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments."
+    },
+    {
+      "control_id": "AC-4",
+      "quote": "All external data lands in a physically separate staging area; only data that passes screening moves inward; failures are quarantined."
+    },
+    {
+      "control_id": "AC-4(9)",
+      "quote": "Humans review quarantined data before it is cleared; depth of review scales with risk."
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N425": [
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "SR-9",
+      "quote": "Accelerator tamper protection covers everywhere plaintext exists; detection may trigger zeroization."
+    },
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection."
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "support remote attestation of identity and boot state."
+    }
+  ],
+  "N426": [
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    },
+    {
+      "control_id": "SR-9",
+      "quote": "Accelerator tamper protection covers everywhere plaintext exists; detection may trigger zeroization."
+    },
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection."
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "support remote attestation of identity and boot state."
+    },
+    {
+      "control_id": "SR-11",
+      "quote": "Qualified bidder and manufacturer lists to prevent counterfeits"
+    }
+  ],
+  "N429": [
+    {
+      "control_id": "PS-3",
+      "quote": "Private-sector disclosure form at every tier, verified interviews at higher tiers, rescreening every 13–18 months by tier."
+    },
+    {
+      "control_id": "PS-2",
+      "quote": "Every position gets a Sensitivity Level (SenL-1 to SenL-5) based on access to covered models and infrastructure."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "PS-6",
+      "quote": "Agreement obligations rise with SenL level, from NDA up to custodian protocols and post-employment restrictions."
+    }
+  ],
+  "N430": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments."
+    }
+  ],
+  "N433": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    },
+    {
+      "control_id": "SC-32",
+      "quote": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation."
+    },
+    {
+      "control_id": "SC-8(5)",
+      "quote": "All Weight Enclave traffic leaving a Red Zone uses CNSSI 7003 protected distribution."
+    }
+  ],
+  "N434": [
+    {
+      "control_id": "SC-8(1)",
+      "quote": "two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links."
+    },
+    {
+      "control_id": "SC-29",
+      "quote": "At least two inline encryptors from different suppliers in series on each inter-facility link (NSA Rule of Two)."
+    },
+    {
+      "control_id": "SC-8(5)",
+      "quote": "All Weight Enclave traffic leaving a Red Zone uses CNSSI 7003 protected distribution."
+    },
+    {
+      "control_id": "SC-13",
+      "quote": "Inline encryptors FIPS 140-3 Level 3 validated"
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    }
+  ],
+  "N437": [
+    {
+      "control_id": "SC-7",
+      "quote": "The SL5 Network has no external connections and no publicly accessible components."
+    },
+    {
+      "control_id": "SR-13",
+      "quote": "Criticality-ranked inventory of all suppliers with identities, products and risk levels."
+    },
+    {
+      "control_id": "PS-6",
+      "quote": "Agreement obligations rise with SenL level, from NDA up to custodian protocols and post-employment restrictions."
+    }
+  ],
+  "N438": [
+    {
+      "control_id": "SR-6",
+      "quote": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity."
+    },
+    {
+      "control_id": "SR-11",
+      "quote": "Qualified bidder and manufacturer lists to prevent counterfeits"
+    },
+    {
+      "control_id": "SR-13",
+      "quote": "Criticality-ranked inventory of all suppliers with identities, products and risk levels."
+    },
+    {
+      "control_id": "SR-3(1)",
+      "quote": "Diversify sources for critical components to remove single points of failure"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N439": [
+    {
+      "control_id": "SA-11",
+      "quote": "counterfeit detection, component origin checks, configuration review, physical inspection"
+    },
+    {
+      "control_id": "SR-10",
+      "quote": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing)."
+    }
+  ],
+  "N450": [],
+  "N451": [],
+  "N452": [],
+  "N453": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N454": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N455": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    }
+  ],
+  "N456": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N457": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "AU-9",
+      "quote": "alert on tampering and store audit records so they cannot be altered or suppressed by the activity they record"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N459": [],
+  "N460": [],
+  "N462": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N463": [
+    {
+      "control_id": "AC-4",
+      "quote": "All external data lands in a physically separate staging area; only data that passes screening moves inward; failures are quarantined."
+    },
+    {
+      "control_id": "CM-7(5)",
+      "quote": "Weight Enclaves run only tested, signed code and prohibit interactive coding"
+    }
+  ],
+  "N466": [],
+  "N467": [],
+  "N468": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "PS-6",
+      "quote": "Agreement obligations rise with SenL level, from NDA up to custodian protocols and post-employment restrictions."
+    }
+  ],
+  "N469": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N472": [
+    {
+      "control_id": "PS-3",
+      "quote": "Private-sector disclosure form at every tier, verified interviews at higher tiers, rescreening every 13–18 months by tier."
+    },
+    {
+      "control_id": "PS-2",
+      "quote": "Every position gets a Sensitivity Level (SenL-1 to SenL-5) based on access to covered models and infrastructure."
+    },
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N473": [
+    {
+      "control_id": "PS-6",
+      "quote": "Agreement obligations rise with SenL level, from NDA up to custodian protocols and post-employment restrictions."
+    },
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N474": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged."
+    },
+    {
+      "control_id": "PE-3(8)",
+      "quote": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points."
+    }
+  ],
+  "N475": [
+    {
+      "control_id": "IA-2",
+      "quote": "enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments"
+    },
+    {
+      "control_id": "IA-5",
+      "quote": "prohibition of shared or static credentials for privileged access"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "IA-3",
+      "quote": "Accelerators in Weight Enclaves authenticate with a hardware root of trust, authenticate each other directly"
+    }
+  ],
+  "N478": [],
+  "N479": [],
+  "N480": [],
+  "N481": [],
+  "N484": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N485": [
+    {
+      "control_id": "SC-7(10)",
+      "quote": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests."
+    },
+    {
+      "control_id": "SC-15(3)",
+      "quote": "No wireless or collaborative devices (cameras, microphones, video conferencing) in Red Zones; all equipment hardwired."
+    },
+    {
+      "control_id": "SC-7(21)",
+      "quote": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces."
+    }
+  ],
+  "N486": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    }
+  ],
+  "N487": [
+    {
+      "control_id": "PM-12",
+      "quote": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear."
+    }
+  ],
+  "N489": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "at least one SenL-5 custodian takes part in weight operations"
+    }
+  ],
+  "N490": [
+    {
+      "control_id": "AC-3(2)",
+      "quote": "at least one SenL-5 custodian takes part in weight operations"
+    }
+  ],
+  "N491": [],
+  "N492": [
+    {
+      "control_id": "PE-2(3)",
+      "quote": "everyone else is continuously escorted and logged"
+    },
+    {
+      "control_id": "AC-3(2)",
+      "quote": "Two-person approval for privileged actions, especially those touching covered models or their keys"
+    },
+    {
+      "control_id": "PS-6",
+      "quote": "Agreement obligations rise with SenL level, from NDA up to custodian protocols and post-employment restrictions"
+    }
+  ]
+}

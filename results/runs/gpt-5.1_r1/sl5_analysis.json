@@ -1,0 +1,211 @@
+{
+  "attack_sets": 174,
+  "residual_attack_sets": 21,
+  "root_reachable_with_sl5": true,
+  "residual_examples": [
+    [
+      "Exploit weak differential privacy or data minimization practices in training to increase the model’s propensity to leak secrets"
+    ],
+    [
+      "Issue large volumes of carefully structured queries to elicit rare or verbatim training snippets that contain sensitive information"
+    ],
+    [
+      "Shape model outputs so they stay within superficial policy boundaries while conveying harmful content via indirection"
+    ],
+    [
+      "Exploit organizational pressure for positive safety metrics to discourage escalation of ambiguous but concerning findings"
+    ],
+    [
+      "Cultivate informal relationships with executives to normalize aggressive timelines that sideline security reviews"
+    ],
+    [
+      "Encourage governance structures that concentrate security decisions in a small, more easily influenced leadership circle"
+    ],
+    [
+      "Influence prioritization frameworks so evaluation resources focus on low-impact risks while high-impact scenarios stay underexplored"
+    ],
+    [
+      "Exploit cross-border data transfer or data localization mandates that require replication of weights into a jurisdiction with substantially weaker security controls"
+    ],
+    [
+      "Abuse evaluation or red-teaming prompts to coax the system into revealing otherwise protected training data patterns"
+    ],
+    [
+      "Use trusted intermediaries to frame frontier AI security investments as commercially uncompetitive or unnecessary"
+    ],
+    [
+      "Exploit shared or public benchmarks to overfit models in ways that hide capabilities on truly novel queries"
+    ],
+    [
+      "Exploit lack of linkage between production incidents and upstream model or data changes to avoid rollback of unsafe versions"
+    ],
+    [
+      "Leverage influence over major partners or investors to push for greater openness about model capabilities and internal processes"
+    ],
+    [
+      "Monitor public discourse and professional communities to find staff whose beliefs align with the attacker’s strategic aims",
+      "Embed non-attributed operatives in relevant communities to build trust relationships with candidate insiders"
+    ],
+    [
+      "Leverage legitimate or semi-legitimate access channels to frontier models as a general-purpose analytical resource",
+      "Exploit model-as-a-service architectures that allow scalable, parallelized querying without strong attribution controls"
+    ]
+  ],
+  "leaves_without_any_control": [
+    "N123",
+    "N124",
+    "N158",
+    "N163",
+    "N165",
+    "N170",
+    "N171",
+    "N176",
+    "N177",
+    "N178",
+    "N188",
+    "N200",
+    "N201",
+    "N202",
+    "N238",
+    "N246",
+    "N247",
+    "N248",
+    "N259",
+    "N260",
+    "N265",
+    "N266",
+    "N267",
+    "N268",
+    "N269",
+    "N274",
+    "N276",
+    "N282",
+    "N283",
+    "N284",
+    "N285",
+    "N286",
+    "N331",
+    "N450",
+    "N451",
+    "N452",
+    "N459",
+    "N460",
+    "N466",
+    "N467",
+    "N478",
+    "N479",
+    "N480",
+    "N481",
+    "N491"
+  ],
+  "control_importance": [
+    {
+      "control_id": "AC-3(2)",
+      "attack_sets_opened_if_removed": 6
+    },
+    {
+      "control_id": "IA-5",
+      "attack_sets_opened_if_removed": 3
+    },
+    {
+      "control_id": "PM-12",
+      "attack_sets_opened_if_removed": 3
+    },
+    {
+      "control_id": "IA-2",
+      "attack_sets_opened_if_removed": 2
+    },
+    {
+      "control_id": "AC-4",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "IA-3",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "MP-6",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SC-7(10)",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SC-7(21)",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SI-7(15)",
+      "attack_sets_opened_if_removed": 1
+    }
+  ],
+  "greedy_min_control_set": [
+    {
+      "control_id": "AC-3(2)",
+      "newly_blocked": 54
+    },
+    {
+      "control_id": "SC-7(21)",
+      "newly_blocked": 26
+    },
+    {
+      "control_id": "PE-2(3)",
+      "newly_blocked": 15
+    },
+    {
+      "control_id": "CM-7(5)",
+      "newly_blocked": 12
+    },
+    {
+      "control_id": "IA-5",
+      "newly_blocked": 12
+    },
+    {
+      "control_id": "SR-10",
+      "newly_blocked": 9
+    },
+    {
+      "control_id": "PM-12",
+      "newly_blocked": 9
+    },
+    {
+      "control_id": "IA-2",
+      "newly_blocked": 4
+    },
+    {
+      "control_id": "SI-7(15)",
+      "newly_blocked": 4
+    },
+    {
+      "control_id": "IA-3",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SC-7(10)",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SI-3",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "PS-6",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "AC-4",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "MP-6",
+      "newly_blocked": 1
+    }
+  ],
+  "branches_still_reachable": [
+    "Bypassing primary security system altogether",
+    "AI-specific attack vectors",
+    "Human intelligence",
+    "Other (beyond the nine categories)"
+  ]
+}

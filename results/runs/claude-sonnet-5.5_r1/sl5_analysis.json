@@ -1,0 +1,108 @@
+{
+  "attack_sets": 96,
+  "residual_attack_sets": 4,
+  "root_reachable_with_sl5": true,
+  "residual_examples": [
+    [
+      "Obtain weights from a licensed partner, government customer, or foreign or on-premises deployment that holds copies under weaker security."
+    ],
+    [
+      "Gain control or influence over the developer through acquisition, investment, or board seats, then obtain weights through legitimate governance rights."
+    ],
+    [
+      "Pressure the developer through diplomatic, regulatory, or trade-policy leverage to share or escrow weights, for example in a mandated-access or technology-transfer deal."
+    ],
+    [
+      "Obtain high-volume API access, possibly via many cover identities.",
+      "Use model outputs to distill or reconstruct a functional copy, since monitoring cannot reliably separate this from normal use."
+    ]
+  ],
+  "leaves_without_any_control": [
+    "N75",
+    "N80",
+    "N81",
+    "N176",
+    "N177",
+    "N179"
+  ],
+  "control_importance": [
+    {
+      "control_id": "SC-7",
+      "attack_sets_opened_if_removed": 2
+    },
+    {
+      "control_id": "IA-2",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "MP-6",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SC-7(10)",
+      "attack_sets_opened_if_removed": 1
+    }
+  ],
+  "greedy_min_control_set": [
+    {
+      "control_id": "AC-3(2)",
+      "newly_blocked": 27
+    },
+    {
+      "control_id": "SC-7(21)",
+      "newly_blocked": 15
+    },
+    {
+      "control_id": "CM-7(5)",
+      "newly_blocked": 10
+    },
+    {
+      "control_id": "SR-10",
+      "newly_blocked": 8
+    },
+    {
+      "control_id": "PE-2(3)",
+      "newly_blocked": 7
+    },
+    {
+      "control_id": "IA-2",
+      "newly_blocked": 6
+    },
+    {
+      "control_id": "SC-8(1)",
+      "newly_blocked": 6
+    },
+    {
+      "control_id": "PM-12",
+      "newly_blocked": 4
+    },
+    {
+      "control_id": "SC-7",
+      "newly_blocked": 3
+    },
+    {
+      "control_id": "MP-6",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SI-7(10)",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "AC-4(9)",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "SC-7(10)",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "SA-4",
+      "newly_blocked": 1
+    }
+  ],
+  "branches_still_reachable": [
+    "AI-specific attack vectors",
+    "Other (beyond the nine categories)"
+  ]
+}

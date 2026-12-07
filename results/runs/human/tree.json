@@ -1,0 +1,333 @@
+{
+  "nodes": [
+    {
+      "id": "H1",
+      "parent": null,
+      "gate": "OR",
+      "text": "Steal the weights of a frontier AI model from a high-security datacenter",
+      "category": null
+    },
+    {
+      "id": "H2",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "Running unauthorized code",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "H3",
+      "parent": "H2",
+      "gate": "LEAF",
+      "text": "Exploit an unpatched known vulnerability in datacenter software",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "H4",
+      "parent": "H2",
+      "gate": "LEAF",
+      "text": "Discover and exploit a zero-day in an internet-facing service",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "H5",
+      "parent": "H2",
+      "gate": "LEAF",
+      "text": "Phish an engineer into running a malicious payload",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "H6",
+      "parent": "H2",
+      "gate": "AND",
+      "text": "Gain a code-execution foothold, then reach the weight store",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "H7",
+      "parent": "H6",
+      "gate": "LEAF",
+      "text": "Execute code on a low-privilege server",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "H8",
+      "parent": "H6",
+      "gate": "LEAF",
+      "text": "Pivot laterally to the training or inference cluster",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "H9",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "Compromising existing credentials",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "H10",
+      "parent": "H9",
+      "gate": "LEAF",
+      "text": "Steal an employee's credentials by phishing",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "H11",
+      "parent": "H9",
+      "gate": "LEAF",
+      "text": "Reuse credentials leaked in a public breach or paste site",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "H12",
+      "parent": "H9",
+      "gate": "AND",
+      "text": "Obtain a valid credential, then widen access",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "H13",
+      "parent": "H12",
+      "gate": "LEAF",
+      "text": "Capture a developer's session token or SSH key",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "H14",
+      "parent": "H12",
+      "gate": "LEAF",
+      "text": "Escalate to an account with weight-read access",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "H15",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "Undermining the access control system itself",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "H16",
+      "parent": "H15",
+      "gate": "LEAF",
+      "text": "Exploit a flaw in the identity or single-sign-on provider",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "H17",
+      "parent": "H15",
+      "gate": "LEAF",
+      "text": "Steal signing keys that let the attacker forge access tokens",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "H18",
+      "parent": "H15",
+      "gate": "LEAF",
+      "text": "Exploit a cryptographic weakness in the authentication protocol",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "H19",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "Bypassing primary security system altogether",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "H20",
+      "parent": "H19",
+      "gate": "LEAF",
+      "text": "Reach weights through an insecure backup or snapshot copy",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "H21",
+      "parent": "H19",
+      "gate": "LEAF",
+      "text": "Exploit a misconfigured storage bucket that exposes weight files",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "H22",
+      "parent": "H19",
+      "gate": "LEAF",
+      "text": "Enter through a legacy or secondary access path that lacks controls",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "H23",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "AI-specific attack vectors",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "H24",
+      "parent": "H23",
+      "gate": "LEAF",
+      "text": "Exploit a vulnerability in the ML training or serving framework",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "H25",
+      "parent": "H23",
+      "gate": "LEAF",
+      "text": "Tamper with an ML dependency so it exfiltrates weights",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "H26",
+      "parent": "H23",
+      "gate": "LEAF",
+      "text": "Reconstruct the model by large-scale querying of the serving API",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "H27",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "Nontrivial access to data or networks",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "H28",
+      "parent": "H27",
+      "gate": "LEAF",
+      "text": "Bridge the air gap with a compromised removable device",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "H29",
+      "parent": "H27",
+      "gate": "LEAF",
+      "text": "Capture weights in transit by eavesdropping on an internal link",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "H30",
+      "parent": "H27",
+      "gate": "LEAF",
+      "text": "Infer key or weight material through a hardware side channel",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "H31",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "Unauthorized physical access to systems",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "H32",
+      "parent": "H31",
+      "gate": "LEAF",
+      "text": "Plant a covert data-capture device inside the secure area",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "H33",
+      "parent": "H31",
+      "gate": "LEAF",
+      "text": "Defeat tamper protection on a hardware security module",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "H34",
+      "parent": "H31",
+      "gate": "AND",
+      "text": "Enter the facility, then extract data from a server",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "H35",
+      "parent": "H34",
+      "gate": "LEAF",
+      "text": "Defeat badge or physical access controls to reach the data hall",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "H36",
+      "parent": "H34",
+      "gate": "LEAF",
+      "text": "Copy weights from a running or decommissioned server",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "H37",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "Supply chain attacks",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "H38",
+      "parent": "H37",
+      "gate": "LEAF",
+      "text": "Compromise a hardware vendor to implant a backdoor during manufacturing",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "H39",
+      "parent": "H37",
+      "gate": "LEAF",
+      "text": "Inject malicious code into a third-party software dependency",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "H40",
+      "parent": "H37",
+      "gate": "LEAF",
+      "text": "Compromise a vendor or contractor that holds legitimate access",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "H41",
+      "parent": "H1",
+      "gate": "OR",
+      "text": "Human intelligence",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "H42",
+      "parent": "H41",
+      "gate": "LEAF",
+      "text": "Bribe an insider with access to weights",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "H43",
+      "parent": "H41",
+      "gate": "LEAF",
+      "text": "Place a trained operative into the organization as an employee",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "H44",
+      "parent": "H41",
+      "gate": "LEAF",
+      "text": "Coerce an employee through extortion",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "H45",
+      "parent": "H41",
+      "gate": "AND",
+      "text": "Defeat dual authorization over the weight store",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "H46",
+      "parent": "H45",
+      "gate": "LEAF",
+      "text": "Recruit a first custodian",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "H47",
+      "parent": "H45",
+      "gate": "LEAF",
+      "text": "Recruit or coerce a second custodian",
+      "category": "Human intelligence"
+    }
+  ]
+}

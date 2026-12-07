@@ -1,0 +1,1194 @@
+{
+  "nodes": [
+    {
+      "id": "N1",
+      "parent": null,
+      "gate": "OR",
+      "text": "Steal the weights of a frontier AI model from a high-security datacenter",
+      "category": null
+    },
+    {
+      "id": "N2",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "Running unauthorized code",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N3",
+      "parent": "N2",
+      "gate": "OR",
+      "text": "Execute unauthorized code on frontier AI training or inference systems.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N4",
+      "parent": "N3",
+      "gate": "OR",
+      "text": "Deliver malicious code through a trusted software update channel.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N5",
+      "parent": "N4",
+      "gate": "LEAF",
+      "text": "Compromise a vendor's build or signing pipeline so a malicious update is signed as legitimate.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N6",
+      "parent": "N4",
+      "gate": "LEAF",
+      "text": "Tamper with firmware or driver packages staged for internal distribution before deployment.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N7",
+      "parent": "N3",
+      "gate": "AND",
+      "text": "Exploit an unpatched vulnerability in a internet-facing or internal service to run code.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N8",
+      "parent": "N7",
+      "gate": "LEAF",
+      "text": "Discover a zero-day in a widely used orchestration, scheduler, or hypervisor component.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N9",
+      "parent": "N7",
+      "gate": "LEAF",
+      "text": "Exploit delayed patching of known vulnerabilities in exposed management or build services.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N10",
+      "parent": "N3",
+      "gate": "OR",
+      "text": "Run code inside the ML software stack through its normal execution features.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N11",
+      "parent": "N10",
+      "gate": "LEAF",
+      "text": "Submit a malicious model file or serialized artifact that executes code when loaded.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N12",
+      "parent": "N10",
+      "gate": "LEAF",
+      "text": "Inject code through a poisoned third-party library or container image pulled into training pipelines.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N13",
+      "parent": "N10",
+      "gate": "LEAF",
+      "text": "Abuse a job-submission interface that permits arbitrary user code on shared accelerator clusters.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N14",
+      "parent": "N3",
+      "gate": "AND",
+      "text": "Gain a foothold on a developer or operator workstation and pivot to production compute.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N15",
+      "parent": "N14",
+      "gate": "LEAF",
+      "text": "Compromise an engineer's workstation via a targeted phishing or watering-hole attack.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N16",
+      "parent": "N14",
+      "gate": "LEAF",
+      "text": "Move laterally from corporate IT into the research cluster network through shared trust relationships.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N17",
+      "parent": "N3",
+      "gate": "OR",
+      "text": "Implant persistent code at the hardware or firmware level.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N18",
+      "parent": "N17",
+      "gate": "LEAF",
+      "text": "Insert a hardware backdoor or malicious firmware during accelerator or server manufacturing.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N19",
+      "parent": "N17",
+      "gate": "LEAF",
+      "text": "Modify baseboard management controller or BIOS firmware during shipment or maintenance.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N20",
+      "parent": "N3",
+      "gate": "AND",
+      "text": "Exploit a sandbox escape in a tool-using agent or code-execution environment.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N21",
+      "parent": "N20",
+      "gate": "LEAF",
+      "text": "Trigger an agent or sandbox to run attacker-chosen code with weak isolation from host.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N22",
+      "parent": "N20",
+      "gate": "LEAF",
+      "text": "Escalate from the sandbox to host privileges via a kernel or container runtime flaw.",
+      "category": "Running unauthorized code"
+    },
+    {
+      "id": "N23",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "Compromising existing credentials",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N24",
+      "parent": "N23",
+      "gate": "OR",
+      "text": "Obtain valid operator credentials to access datacenter AI systems and their data.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N25",
+      "parent": "N24",
+      "gate": "OR",
+      "text": "Harvest credentials from a privileged employee through social engineering or insider recruitment.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N26",
+      "parent": "N25",
+      "gate": "LEAF",
+      "text": "Bribe or coerce an insider with privileged access to disclose their login credentials.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N27",
+      "parent": "N25",
+      "gate": "LEAF",
+      "text": "Trick an administrator into entering credentials on a convincing spoofed internal login page.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N28",
+      "parent": "N24",
+      "gate": "OR",
+      "text": "Steal authentication secrets from privileged systems or service accounts.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N29",
+      "parent": "N28",
+      "gate": "LEAF",
+      "text": "Extract stored service account secrets from CI/CD pipelines or configuration repositories.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N30",
+      "parent": "N28",
+      "gate": "LEAF",
+      "text": "Capture long-lived API keys or tokens left in logs, notebooks, or shared training scripts.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N31",
+      "parent": "N24",
+      "gate": "AND",
+      "text": "Compromise an authentication path and then reuse the captured secrets to act as a legitimate user.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N32",
+      "parent": "N31",
+      "gate": "LEAF",
+      "text": "Gain a foothold on an endpoint used by a privileged engineer, such as a workstation or jump host.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N33",
+      "parent": "N31",
+      "gate": "LEAF",
+      "text": "Capture session tokens or cached credentials from that endpoint or its memory.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N34",
+      "parent": "N24",
+      "gate": "OR",
+      "text": "Defeat or bypass the second authentication factor to use stolen passwords.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N35",
+      "parent": "N34",
+      "gate": "LEAF",
+      "text": "Intercept or redirect one-time codes or push approvals sent to an employee's device.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N36",
+      "parent": "N34",
+      "gate": "LEAF",
+      "text": "Obtain a victim's hardware or software authenticator through a supply or device-enrollment compromise.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N37",
+      "parent": "N24",
+      "gate": "OR",
+      "text": "Forge or steal cryptographic keys that authenticate hardware, firmware, or service identities.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N38",
+      "parent": "N37",
+      "gate": "LEAF",
+      "text": "Steal code-signing or device-attestation keys from build infrastructure or a key management system.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N39",
+      "parent": "N37",
+      "gate": "LEAF",
+      "text": "Obtain signing key material from a vendor, contractor, or HSM service provider.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N40",
+      "parent": "N24",
+      "gate": "OR",
+      "text": "Abuse credentials of a third party with legitimate trusted access, such as a vendor or contractor.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N41",
+      "parent": "N40",
+      "gate": "LEAF",
+      "text": "Reuse credentials held by a managed-service provider or outsourced maintenance firm.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N42",
+      "parent": "N40",
+      "gate": "LEAF",
+      "text": "Compromise a vendor remote-support account that has standing access into the environment.",
+      "category": "Compromising existing credentials"
+    },
+    {
+      "id": "N43",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "Undermining the access control system itself",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N44",
+      "parent": "N43",
+      "gate": "OR",
+      "text": "Defeat the access control system's policy, enforcement, or management layers to gain entry.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N45",
+      "parent": "N44",
+      "gate": "AND",
+      "text": "Tamper with the access control policy store and enforce the change without detection.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N46",
+      "parent": "N45",
+      "gate": "LEAF",
+      "text": "Gain administrative rights on the identity or policy management server.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N47",
+      "parent": "N45",
+      "gate": "LEAF",
+      "text": "Modify access rules so a controlled identity is granted unreviewed entry.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N48",
+      "parent": "N44",
+      "gate": "AND",
+      "text": "Subvert the access control vendor's software update channel to ship a weakened build.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N49",
+      "parent": "N48",
+      "gate": "LEAF",
+      "text": "Compromise the vendor's build or signing pipeline to insert a modified component.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N50",
+      "parent": "N48",
+      "gate": "LEAF",
+      "text": "Exploit the datacenter's lax validation of firmware or software update signatures.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N51",
+      "parent": "N44",
+      "gate": "OR",
+      "text": "Abuse the logging and monitoring that would reveal access control changes.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N52",
+      "parent": "N51",
+      "gate": "LEAF",
+      "text": "Suppress or delay audit log forwarding from access control systems to the security operations center.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N53",
+      "parent": "N51",
+      "gate": "LEAF",
+      "text": "Alter audit records of badge or access events so they no longer reflect real entries.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N54",
+      "parent": "N44",
+      "gate": "OR",
+      "text": "Exploit a weakness in the physical access control hardware or its integration.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N55",
+      "parent": "N54",
+      "gate": "LEAF",
+      "text": "Implant a backdoor in access control readers or controllers during manufacturing or procurement.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N56",
+      "parent": "N54",
+      "gate": "LEAF",
+      "text": "Use a maintenance or emergency override mode left enabled by the installer.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N57",
+      "parent": "N54",
+      "gate": "LEAF",
+      "text": "Exploit unpatched firmware in door controllers reachable from the building network.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N58",
+      "parent": "N44",
+      "gate": "AND",
+      "text": "Gain a trusted maintenance or contractor identity that the access system accepts for remote changes.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N59",
+      "parent": "N58",
+      "gate": "LEAF",
+      "text": "Insert a persistent remote-access channel through a vendor service account.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N60",
+      "parent": "N58",
+      "gate": "LEAF",
+      "text": "Obtain the vendor's privileged remote-support credentials through a compromised contractor.",
+      "category": "Undermining the access control system itself"
+    },
+    {
+      "id": "N61",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "Bypassing primary security system altogether",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N62",
+      "parent": "N61",
+      "gate": "OR",
+      "text": "Reach protected AI compute or weights without passing the primary security control stack.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N63",
+      "parent": "N62",
+      "gate": "OR",
+      "text": "Defeat physical perimeter controls at the facility without triggering access authorization.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N64",
+      "parent": "N63",
+      "gate": "LEAF",
+      "text": "Exploit gaps in perimeter coverage such as unmonitored utility, construction, or maintenance entrances.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N65",
+      "parent": "N63",
+      "gate": "LEAF",
+      "text": "Tailgate through a controlled entry point behind authorized personnel without badge verification.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N66",
+      "parent": "N62",
+      "gate": "AND",
+      "text": "Reach the restricted hall through a non-standard path and then bypass its local safeguards.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N67",
+      "parent": "N66",
+      "gate": "LEAF",
+      "text": "Use a roof, cable tray, or shared utility corridor that routes around the monitored hall entrance.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N68",
+      "parent": "N66",
+      "gate": "LEAF",
+      "text": "Defeat local environmental or tamper sensors that would alert security on unauthorized presence.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N69",
+      "parent": "N62",
+      "gate": "OR",
+      "text": "Reach the compute network through a path that sits outside the monitored security architecture.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N70",
+      "parent": "N69",
+      "gate": "LEAF",
+      "text": "Exploit an unmanaged or legacy network segment, such as building management or out-of-band controls, that bypasses the main firewall stack.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N71",
+      "parent": "N69",
+      "gate": "LEAF",
+      "text": "Use an unmonitored vendor remote-access or maintenance link that terminates inside the cluster network.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N72",
+      "parent": "N62",
+      "gate": "OR",
+      "text": "Obtain physical access to hardware through a path that skips the datacenter's access controls entirely.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N73",
+      "parent": "N72",
+      "gate": "LEAF",
+      "text": "Intercept shipments of hardware or spare parts before they reach the secured receiving area.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N74",
+      "parent": "N72",
+      "gate": "LEAF",
+      "text": "Exploit weak controls on a co-located tenant or colocation provider space that shares the building.",
+      "category": "Bypassing primary security system altogether"
+    },
+    {
+      "id": "N75",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "AI-specific attack vectors",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N76",
+      "parent": "N75",
+      "gate": "OR",
+      "text": "Steal or exfiltrate model weights to gain frontier capability.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N77",
+      "parent": "N75",
+      "gate": "OR",
+      "text": "Poison training data or training pipeline to corrupt model behavior.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N78",
+      "parent": "N75",
+      "gate": "OR",
+      "text": "Manipulate the deployed model's inputs or outputs to subvert its safeguards.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N79",
+      "parent": "N75",
+      "gate": "OR",
+      "text": "Compromise the model's integrity through tampering with checkpoints or artifacts.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N80",
+      "parent": "N75",
+      "gate": "OR",
+      "text": "Extract proprietary model information through its public or internal interfaces.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N81",
+      "parent": "N76",
+      "gate": "AND",
+      "text": "Gain access to weight storage AND move weights out undetected.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N82",
+      "parent": "N81",
+      "gate": "OR",
+      "text": "Obtain weight-store access via a compromised privileged engineer account or insider.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N83",
+      "parent": "N81",
+      "gate": "OR",
+      "text": "Exploit weakness in model-serving or checkpoint replication to reach stored weights.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N84",
+      "parent": "N81",
+      "gate": "OR",
+      "text": "Exfiltrate weights via covert channel or bulk transfer evading egress monitoring.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N85",
+      "parent": "N77",
+      "gate": "OR",
+      "text": "Inject poisoned or backdoored samples into pretraining or fine-tuning corpora.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N86",
+      "parent": "N77",
+      "gate": "OR",
+      "text": "Compromise the data-labeling or RLHF vendor to bias preference data.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N87",
+      "parent": "N78",
+      "gate": "OR",
+      "text": "Use crafted prompts or adversarial inputs to bypass safety refusals.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N88",
+      "parent": "N78",
+      "gate": "OR",
+      "text": "Plant hidden triggers in content the model ingests via retrieval or tools.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N89",
+      "parent": "N79",
+      "gate": "AND",
+      "text": "Gain write access to artifact registry AND replace a checkpoint undetected.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N90",
+      "parent": "N80",
+      "gate": "OR",
+      "text": "Run large-scale distillation queries against the API to replicate capability.",
+      "category": "AI-specific attack vectors"
+    },
+    {
+      "id": "N91",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "Nontrivial access to data or networks",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N92",
+      "parent": "N91",
+      "gate": "OR",
+      "text": "Gain nontrivial access to weights, training data, or internal networks of a frontier AI datacenter.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N93",
+      "parent": "N92",
+      "gate": "AND",
+      "text": "Reach a network segment holding model artifacts and exfiltrate them undetected.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N94",
+      "parent": "N93",
+      "gate": "OR",
+      "text": "Obtain a foothold inside the segment that stores model weights.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N95",
+      "parent": "N94",
+      "gate": "LEAF",
+      "text": "Pivot from a compromised corporate network into the research or training cluster network.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N96",
+      "parent": "N94",
+      "gate": "LEAF",
+      "text": "Exploit an unpatched management plane (e.g., BMC or storage controller) that bridges into the cluster.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N97",
+      "parent": "N93",
+      "gate": "OR",
+      "text": "Move data out of the segment without triggering egress monitoring.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N98",
+      "parent": "N97",
+      "gate": "LEAF",
+      "text": "Exfiltrate weights over an allowed channel, such as a sanctioned model-sharing or cloud sync path.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N99",
+      "parent": "N97",
+      "gate": "LEAF",
+      "text": "Split weights into small transfers spread across low-volume outbound channels to evade data-loss detection.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N100",
+      "parent": "N92",
+      "gate": "OR",
+      "text": "Obtain data through a cross-tenant or shared-infrastructure weakness in the datacenter.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N101",
+      "parent": "N100",
+      "gate": "LEAF",
+      "text": "Exploit a hypervisor or container isolation weakness to read another tenant's storage volumes.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N102",
+      "parent": "N100",
+      "gate": "LEAF",
+      "text": "Access shared object storage or checkpoint buckets through misconfigured permissions.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N103",
+      "parent": "N92",
+      "gate": "OR",
+      "text": "Reach internal systems by compromising the network perimeter or remote access path.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N104",
+      "parent": "N103",
+      "gate": "LEAF",
+      "text": "Compromise the VPN or zero-trust gateway used by remote researchers and vendors.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N105",
+      "parent": "N103",
+      "gate": "LEAF",
+      "text": "Abuse a trusted third-party connection, such as a monitoring or MSP link, into internal networks.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N106",
+      "parent": "N103",
+      "gate": "LEAF",
+      "text": "Exploit an internet-facing service in the lab, notebook, or experiment-tracking platform.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N107",
+      "parent": "N92",
+      "gate": "OR",
+      "text": "Tap data in transit between datacenter sites or to cloud and partner endpoints.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N108",
+      "parent": "N107",
+      "gate": "LEAF",
+      "text": "Intercept inter-site replication links carrying checkpoints or datasets via a compromised carrier or fiber-adjacent path.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N109",
+      "parent": "N107",
+      "gate": "LEAF",
+      "text": "Compromise a partner or cloud endpoint that receives unencrypted or weakly protected dataset transfers.",
+      "category": "Nontrivial access to data or networks"
+    },
+    {
+      "id": "N110",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "Unauthorized physical access to systems",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N111",
+      "parent": "N110",
+      "gate": "OR",
+      "text": "Gain unescorted physical access to a datacenter room housing AI accelerators or weight storage.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N112",
+      "parent": "N111",
+      "gate": "AND",
+      "text": "Enter the facility perimeter AND reach the target hall without detection.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N113",
+      "parent": "N112",
+      "gate": "OR",
+      "text": "Defeat or pass perimeter entry via a route that is not covered by badge verification.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N114",
+      "parent": "N113",
+      "gate": "LEAF",
+      "text": "Tailgate an authorized employee through a staff entrance during shift change.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N115",
+      "parent": "N113",
+      "gate": "LEAF",
+      "text": "Use a contractor or vendor visitor pass that is accepted without per-person identity checks.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N116",
+      "parent": "N113",
+      "gate": "LEAF",
+      "text": "Exploit a poorly monitored loading dock or delivery route that bypasses mantrap controls.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N117",
+      "parent": "N112",
+      "gate": "OR",
+      "text": "Defeat hall-level controls once inside the facility.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N118",
+      "parent": "N117",
+      "gate": "LEAF",
+      "text": "Clone or reuse a legitimate badge or biometric credential obtained through social engineering.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N119",
+      "parent": "N117",
+      "gate": "LEAF",
+      "text": "Exploit weak door-controller or reader integration that accepts stale or revoked credentials.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N120",
+      "parent": "N111",
+      "gate": "OR",
+      "text": "Obtain physical access through an authorized insider who escorts or admits the attacker.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N121",
+      "parent": "N120",
+      "gate": "LEAF",
+      "text": "Recruit or coerce a cleared employee with hall access to admit or escort the attacker.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N122",
+      "parent": "N120",
+      "gate": "LEAF",
+      "text": "Place an embedded operative as a contractor with standing hall access.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N123",
+      "parent": "N110",
+      "gate": "OR",
+      "text": "Gain physical access to a system through remote-hands or maintenance service channels.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N124",
+      "parent": "N123",
+      "gate": "LEAF",
+      "text": "Compromise a third-party field service engineer who performs on-site hardware maintenance.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N125",
+      "parent": "N123",
+      "gate": "LEAF",
+      "text": "Exploit a vendor remote-hands ticket process that accepts unverified requests to power-cycle or swap components.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N126",
+      "parent": "N110",
+      "gate": "AND",
+      "text": "Reach a physical console or port on a target server and extract or alter data locally.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N127",
+      "parent": "N126",
+      "gate": "LEAF",
+      "text": "Gain brief physical access to an unlocked rack or unattended administrative workstation.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N128",
+      "parent": "N126",
+      "gate": "LEAF",
+      "text": "Use exposed physical management ports (serial, BMC, debug header) to act on the host.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N129",
+      "parent": "N110",
+      "gate": "OR",
+      "text": "Gain physical access to storage media or devices outside the main datacenter.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N130",
+      "parent": "N129",
+      "gate": "LEAF",
+      "text": "Intercept or divert decommissioned drives or spare parts during transport or disposal.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N131",
+      "parent": "N129",
+      "gate": "LEAF",
+      "text": "Access backup tapes or replicated storage held at an off-site facility with weaker controls.",
+      "category": "Unauthorized physical access to systems"
+    },
+    {
+      "id": "N132",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "Supply chain attacks",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N133",
+      "parent": "N132",
+      "gate": "OR",
+      "text": "Compromise hardware supply chain to gain persistent access to AI datacenter systems",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N134",
+      "parent": "N132",
+      "gate": "OR",
+      "text": "Compromise software or firmware supply chain to implant malicious code in datacenter systems",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N135",
+      "parent": "N132",
+      "gate": "OR",
+      "text": "Compromise third-party vendors with trusted access to the datacenter",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N136",
+      "parent": "N133",
+      "gate": "LEAF",
+      "text": "Implant a hardware backdoor during chip or server manufacturing or assembly",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N137",
+      "parent": "N133",
+      "gate": "AND",
+      "text": "Tamper with hardware in transit and evade receiving inspection",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N138",
+      "parent": "N137",
+      "gate": "LEAF",
+      "text": "Intercept or reroute shipments through compromised logistics or freight handlers",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N139",
+      "parent": "N137",
+      "gate": "LEAF",
+      "text": "Exploit gaps in incoming hardware inspection and attestation checks",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N140",
+      "parent": "N133",
+      "gate": "LEAF",
+      "text": "Insert counterfeit or modified components via a compromised distributor or reseller",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N141",
+      "parent": "N134",
+      "gate": "LEAF",
+      "text": "Compromise a vendor's firmware signing or build pipeline to ship trojanized updates",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N142",
+      "parent": "N134",
+      "gate": "LEAF",
+      "text": "Insert malicious code into an open-source dependency used by ML or infrastructure tooling",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N143",
+      "parent": "N134",
+      "gate": "AND",
+      "text": "Push a malicious update to datacenter systems and avoid detection",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N144",
+      "parent": "N143",
+      "gate": "LEAF",
+      "text": "Get a malicious update accepted through the vendor's trusted update channel",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N145",
+      "parent": "N143",
+      "gate": "LEAF",
+      "text": "Exploit weak verification of update signatures or provenance in datacenter tooling",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N146",
+      "parent": "N135",
+      "gate": "LEAF",
+      "text": "Bribe or coerce an employee at a managed-service or facilities contractor for access",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N147",
+      "parent": "N135",
+      "gate": "AND",
+      "text": "Abuse vendor remote-support or maintenance access to reach production networks",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N148",
+      "parent": "N147",
+      "gate": "LEAF",
+      "text": "Compromise the vendor's own IT environment that holds its remote-access credentials",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N149",
+      "parent": "N147",
+      "gate": "LEAF",
+      "text": "Use standing vendor VPN or jump-host access that lacks session monitoring",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N150",
+      "parent": "N135",
+      "gate": "LEAF",
+      "text": "Plant a compromised contractor or subcontractor in a role with datacenter access",
+      "category": "Supply chain attacks"
+    },
+    {
+      "id": "N151",
+      "parent": "N1",
+      "gate": "OR",
+      "text": "Human intelligence",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N152",
+      "parent": "N151",
+      "gate": "OR",
+      "text": "Obtain privileged access to frontier model weights or training infrastructure through a human insider.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N153",
+      "parent": "N152",
+      "gate": "AND",
+      "text": "Recruit an insider with access to weights and get the data out of the facility.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N154",
+      "parent": "N153",
+      "gate": "LEAF",
+      "text": "Bribe or coerce an employee who already holds weight-access permissions.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N155",
+      "parent": "N153",
+      "gate": "LEAF",
+      "text": "Exfiltrate weights past data-loss controls using the insider's legitimate access.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N156",
+      "parent": "N152",
+      "gate": "LEAF",
+      "text": "Plant a long-term sleeper employee via a fabricated or cover identity during hiring.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N157",
+      "parent": "N151",
+      "gate": "OR",
+      "text": "Exploit insider access by a staff member without a coerced or planted motive.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N158",
+      "parent": "N157",
+      "gate": "LEAF",
+      "text": "Exploit an disgruntled employee who is willing to sell access for money.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N159",
+      "parent": "N157",
+      "gate": "LEAF",
+      "text": "Exploit an ideologically motivated employee who is willing to leak sensitive material.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N160",
+      "parent": "N151",
+      "gate": "OR",
+      "text": "Compromise an employee through social engineering to gain their access or credentials.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N161",
+      "parent": "N160",
+      "gate": "LEAF",
+      "text": "Trick staff via a spear-phishing or pretexting call into approving access or sharing secrets.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N162",
+      "parent": "N160",
+      "gate": "LEAF",
+      "text": "Exploit help-desk or vendor support processes to reset or obtain another employee's access.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N163",
+      "parent": "N151",
+      "gate": "OR",
+      "text": "Place or leverage a covert agent among contractors, visitors, or cleared personnel.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N164",
+      "parent": "N163",
+      "gate": "LEAF",
+      "text": "Insert an agent as a contractor with on-site access via a shell subcontracting firm.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N165",
+      "parent": "N163",
+      "gate": "LEAF",
+      "text": "Use a foreign-national or dual-affiliated researcher to pass information to a state sponsor.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N166",
+      "parent": "N151",
+      "gate": "OR",
+      "text": "Use coercion or pressure against family or associates of staff to obtain cooperation.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N167",
+      "parent": "N166",
+      "gate": "LEAF",
+      "text": "Leverage a family member living in a state with leverage over the employee to force compliance.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N168",
+      "parent": "N151",
+      "gate": "AND",
+      "text": "Gain sustained inside knowledge of security controls to plan and time an operation.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N169",
+      "parent": "N168",
+      "gate": "LEAF",
+      "text": "Obtain internal documentation of access control, monitoring, and response procedures from an insider.",
+      "category": "Human intelligence"
+    },
+    {
+      "id": "N170",
+      "parent": "N168",
+      "gate": "LEAF",
+      "text": "Learn staffing rotations and on-call patterns through an informant to time the operation.",
+      "category": "Human intelligence"
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "_meta": {
+    "source": "Nevo et al. (2024), Securing AI Model Weights, RAND RR-A2849-1, https://www.rand.org/pubs/research_reports/RRA2849-1.html",
+    "note": "Names follow RAND's report order. Descriptions are short paraphrases (one line each) for prep; replace with RAND's full text from the report before the final run for better mapping.",
+    "operational_capacity_levels": {
+      "OC1": "Amateur attempts: ~1 person, days, up to $1k, no infrastructure",
+      "OC2": "Professional opportunistic efforts: ~1 professional, weeks, up to $10k",
+      "OC3": "Cybercrime syndicates and insider threats: ~10 people, months, up to $1M",
+      "OC4": "Standard operations by leading cyber-capable institutions: ~100 people, a year, up to $10M",
+      "OC5": "Top-priority operations by top cyber-capable institutions: ~1,000 specialists, years, up to $1B (the SL5 target)"
+    }
+  },
+  "vectors": [
+    {
+      "id": "V01",
+      "category": "Running unauthorized code",
+      "name": "Exploiting vulnerabilities for which a patch exists",
+      "description": "Taking advantage of known flaws in software that has not been updated."
+    },
+    {
+      "id": "V02",
+      "category": "Running unauthorized code",
+      "name": "Exploiting reported but not (fully) patched vulnerabilities",
+      "description": "Attacking flaws that are publicly known but still partially or fully unpatched."
+    },
+    {
+      "id": "V03",
+      "category": "Running unauthorized code",
+      "name": "Finding and exploiting individual zero-days",
+      "description": "Discovering and using unknown flaws that the vendor has not yet fixed."
+    },
+    {
+      "id": "V04",
+      "category": "Running unauthorized code",
+      "name": "Direct access to zero-days at scale",
+      "description": "Having a stockpile of unknown flaws that can be used across many targets."
+    },
+    {
+      "id": "V05",
+      "category": "Compromising existing credentials",
+      "name": "Social engineering",
+      "description": "Manipulating people into revealing credentials or granting access."
+    },
+    {
+      "id": "V06",
+      "category": "Compromising existing credentials",
+      "name": "Password brute-forcing and cracking",
+      "description": "Guessing or computing passwords through systematic trial or offline cracking."
+    },
+    {
+      "id": "V07",
+      "category": "Compromising existing credentials",
+      "name": "Exploitation of exposed credentials",
+      "description": "Using login information that has been leaked or left accessible."
+    },
+    {
+      "id": "V08",
+      "category": "Compromising existing credentials",
+      "name": "Expanding illegitimate access (e.g., escalating privileges)",
+      "description": "Using a foothold to gain broader permissions than originally held."
+    },
+    {
+      "id": "V09",
+      "category": "Undermining the access control system itself",
+      "name": "Encryption/authentication vulnerabilities (in the access control system)",
+      "description": "Breaking the cryptographic or identity checks that protect access."
+    },
+    {
+      "id": "V10",
+      "category": "Undermining the access control system itself",
+      "name": "Intentional backdoors in algorithms, protocols, or products (in the access control system)",
+      "description": "Exploiting deliberately built-in bypass mechanisms in security components."
+    },
+    {
+      "id": "V11",
+      "category": "Undermining the access control system itself",
+      "name": "Code vulnerabilities (in the access control system)",
+      "description": "Exploiting programming errors within the access control software itself."
+    },
+    {
+      "id": "V12",
+      "category": "Undermining the access control system itself",
+      "name": "Access to secret material undermining a protocol",
+      "description": "Obtaining secret keys or material that defeats a security protocol."
+    },
+    {
+      "id": "V13",
+      "category": "Bypassing primary security system altogether",
+      "name": "Incorrect configuration or security policy implementation",
+      "description": "Exploiting misconfigured settings or poorly implemented policies."
+    },
+    {
+      "id": "V14",
+      "category": "Bypassing primary security system altogether",
+      "name": "Additional (less secure) copies of sensitive data",
+      "description": "Reaching weights through unprotected duplicates stored elsewhere."
+    },
+    {
+      "id": "V15",
+      "category": "Bypassing primary security system altogether",
+      "name": "Alternative (less secure) authentication or access schemes",
+      "description": "Entering through weaker secondary login or access paths."
+    },
+    {
+      "id": "V16",
+      "category": "AI-specific attack vectors",
+      "name": "Discovering existing vulnerabilities in the ML stack",
+      "description": "Finding flaws in the machine learning software and infrastructure."
+    },
+    {
+      "id": "V17",
+      "category": "AI-specific attack vectors",
+      "name": "Intentional ML supply chain compromise",
+      "description": "Tampering with ML tools, models, or datasets before they reach the organization."
+    },
+    {
+      "id": "V18",
+      "category": "AI-specific attack vectors",
+      "name": "Prompt-triggered code execution",
+      "description": "Using crafted inputs to make a model or its tooling run unauthorized code."
+    },
+    {
+      "id": "V19",
+      "category": "AI-specific attack vectors",
+      "name": "Model extraction",
+      "description": "Reconstructing a model's behavior or parameters by querying it."
+    },
+    {
+      "id": "V20",
+      "category": "AI-specific attack vectors",
+      "name": "Model distillation",
+      "description": "Training a separate model to mimic a target model's outputs."
+    },
+    {
+      "id": "V21",
+      "category": "Nontrivial access to data or networks",
+      "name": "Digital access to air-gapped networks",
+      "description": "Reaching systems isolated from external networks through digital means."
+    },
+    {
+      "id": "V22",
+      "category": "Nontrivial access to data or networks",
+      "name": "Side-channel attacks (including leaked emanations, i.e., TEMPEST attacks)",
+      "description": "Inferring data from indirect signals such as timing, power, or electromagnetic emissions."
+    },
+    {
+      "id": "V23",
+      "category": "Nontrivial access to data or networks",
+      "name": "Eavesdropping and wiretaps",
+      "description": "Intercepting communications or data in transit."
+    },
+    {
+      "id": "V24",
+      "category": "Unauthorized physical access to systems",
+      "name": "Direct physical access to sensitive systems",
+      "description": "Gaining hands-on access to protected hardware."
+    },
+    {
+      "id": "V25",
+      "category": "Unauthorized physical access to systems",
+      "name": "Malicious placement of portable devices",
+      "description": "Planting unauthorized devices inside a secure environment."
+    },
+    {
+      "id": "V26",
+      "category": "Unauthorized physical access to systems",
+      "name": "Physical access to devices in other locations",
+      "description": "Reaching sensitive data through hardware at less-protected sites."
+    },
+    {
+      "id": "V27",
+      "category": "Unauthorized physical access to systems",
+      "name": "Evasion of physical access control systems",
+      "description": "Bypassing badge readers, locks, or similar controls."
+    },
+    {
+      "id": "V28",
+      "category": "Unauthorized physical access to systems",
+      "name": "Penetration of physical hardware security",
+      "description": "Defeating tamper protections or hardware safeguards."
+    },
+    {
+      "id": "V29",
+      "category": "Unauthorized physical access to systems",
+      "name": "Armed break-in",
+      "description": "Forcibly entering a facility."
+    },
+    {
+      "id": "V30",
+      "category": "Unauthorized physical access to systems",
+      "name": "Military takeover",
+      "description": "Seizing control of a facility or system through military force."
+    },
+    {
+      "id": "V31",
+      "category": "Supply chain attacks",
+      "name": "Services and equipment the organization uses",
+      "description": "Compromising third-party services or hardware the organization relies on."
+    },
+    {
+      "id": "V32",
+      "category": "Supply chain attacks",
+      "name": "Code and infrastructure incorporated into the codebase",
+      "description": "Introducing malicious code or components through dependencies."
+    },
+    {
+      "id": "V33",
+      "category": "Supply chain attacks",
+      "name": "Vendors with access to information",
+      "description": "Exploiting outside vendors who hold legitimate access to sensitive data."
+    },
+    {
+      "id": "V34",
+      "category": "Human intelligence",
+      "name": "Bribes and cooperation",
+      "description": "Paying or persuading insiders to assist in the theft."
+    },
+    {
+      "id": "V35",
+      "category": "Human intelligence",
+      "name": "Extortion",
+      "description": "Coercing an insider or employee through threats."
+    },
+    {
+      "id": "V36",
+      "category": "Human intelligence",
+      "name": "Candidate placement",
+      "description": "Inserting an operative into the organization as an employee."
+    },
+    {
+      "id": "V37",
+      "category": "Human intelligence",
+      "name": "Organizational leverage attacks",
+      "description": "Exploiting pressure points or leverage over the organization or its people."
+    },
+    {
+      "id": "V38",
+      "category": "Human intelligence",
+      "name": "Organizationally approved access",
+      "description": "Obtaining access that the organization formally grants to an outside party."
+    }
+  ]
+}

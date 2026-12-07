@@ -1,0 +1,1631 @@
+{
+  "N2": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#104",
+    "quote": "tasklist /v Command displays detailed information about currently running processes, including the name, PID, session number, and memory usage.",
+    "reason": "The advisory documents Volt Typhoon's command-line execution on compromised Windows hosts (process enumeration, taskkill of rdpservice.exe), an established post-compromise technique for running unauthorized code. The passage is about enumeration commands rather than code execution itself, but it documents actual unauthorized command execution in real intrusions.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N3": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#459",
+    "quote": "Microsoft provided recommendations through the IT Sector Coordinating Council",
+    "reason": "Passages discuss government and industry frontier AI security initiatives but do not describe any unauthorized code execution on AI training or inference systems. Ingredients (AI security focus, nation-state actors targeting IT) are present; the exact step is not.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N4": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#328",
+    "quote": "This end-to-end control of a device update is very difficult to achieve, and results in the “infinite loop” cycle described above",
+    "reason": "Passage describes the difficulty of controlling device updates and the security debt they create, which is a precondition for update-channel abuse, but does not describe a malicious update delivered through a trusted channel.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N5": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes compromising a vendor's build or signing pipeline to sign a malicious update. The supply-chain passages mention the SolarWinds-style context only indirectly and do not describe signing compromise.",
+    "verified": false,
+    "flag": ""
+  },
+  "N6": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#119",
+    "quote": "Microsoft has observed various techniques to disable or otherwise tamper with security policies, including Windows Registry modifications",
+    "reason": "Passage documents tampering with security tooling and driver tampering by threat actors, which supports tampering as a technique, but does not describe tampering with firmware or driver packages staged for internal distribution.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N7": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#24",
+    "quote": "In one confirmed compromise, Volt Typhoon actors likely obtained initial access by exploiting CVE-2022-42475 in a network perimeter FortiGate 300D firewall that was not patched.",
+    "reason": "A confirmed real-world exploitation of an unpatched internet-facing service to gain code execution/access, matching the AND node's exploit-unpatched-vulnerability step.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N8": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "Mandiant_MTrends24#169",
+    "quote": "In 2023, we tracked a combined total of 97 unique zero-day vulnerabilities exploited in-the-wild, surpassing the volume tracked in 2022 by nearly 56%.",
+    "reason": "Documents in-the-wild zero-day exploitation at scale, and Volt Typhoon discovering zero-days (CISA_VoltTyphoon#24). However, the node specifically concerns zero-days in orchestration, scheduler, or hypervisor components, which no passage covers; grade reflects general zero-day precedent, so this is plausible rather than documented for the exact target.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N9": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#73",
+    "quote": "Apply patches for internet-facing systems within a risk-informed span of time [CPG 1E]. Prioritize patching critical assets, known exploited vulnerabilities",
+    "reason": "The advisory documents that Volt Typhoon exploits known, unpatched vulnerabilities in internet-facing appliances, and the CVE-2022-42475 case shows an unpatched device compromised. The exact target (management or build services) is narrower, so this is grounded in the documented pattern.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N10": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#258",
+    "quote": "Executing malware • Copying large numbers of documents to a local drive",
+    "reason": "Lists executing malware and downloading prohibited software as insider indicators, which supports running unauthorized code via normal execution features, but does not describe a stack-level execution step.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N11": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#133",
+    "quote": "T1620: Reflective Code Loading 8.6% T1222: File and Directory Permissions 7.9%",
+    "reason": "Shows reflective code loading and masquerading techniques observed in incidents, which supports code execution via loaded artifacts, but no passage describes a malicious model file or serialized artifact.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N12": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages cover phishing and general T1195-style trends but none describe poisoning a third-party library or container image used in training pipelines.",
+    "verified": false,
+    "flag": ""
+  },
+  "N13": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes abuse of a job-submission interface on shared accelerator clusters.",
+    "verified": false,
+    "flag": ""
+  },
+  "N14": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#135",
+    "quote": "T1553.002: Code Signing 0.6% T1553.005: Mark-of-the-Web Bypass 0.2% T1578: Modify Cloud Compute Infrastructure",
+    "reason": "Shows developer-adjacent and cloud compute techniques observed in incidents, but no passage documents foothold on a developer workstation pivoting to production compute as a chain.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N15": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#39",
+    "quote": "Volt Typhoon actors obtained the history file from the User Data directory of a network administrator user's Chrome browser.",
+    "reason": "Describes an actual compromise of an administrator workstation by targeted access and harvesting of user data, supporting workstation compromise; phishing or watering-hole entry is not explicitly shown in this passage.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N16": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "Mandiant_MTrends24#240",
+    "quote": "Cloud compute instances often have network connectivity to organization on-premises networks via virtual private network, and can provide an avenue for lateral movement.",
+    "reason": "Describes lateral movement from cloud into on-premises networks via trust paths, supporting the ingredients, but not a move into a research cluster specifically.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N17": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#67",
+    "quote": "Audit all network appliance and edge device configurations with indicators of malicious activity for signs of unauthorized or malicious configuration changes.",
+    "reason": "Edge device and boot-time configuration tampering is referenced as a concern, and UNC3886 firmware-level backdoor on appliances is described, supporting plausibility of persistent low-level implants, though not on ML hardware.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N18": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages discuss firmware update bugs and outages (MSFT_DDR24#331) and Volt Typhoon mitigation advice to update firmware, but none describes inserting a hardware backdoor or malicious firmware during accelerator or server manufacturing.",
+    "verified": false,
+    "flag": ""
+  },
+  "N19": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes modifying BMC or BIOS firmware during shipment or maintenance. Passages cover accidental firmware update outages and generic configuration audits only.",
+    "verified": false,
+    "flag": ""
+  },
+  "N20": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes exploiting a sandbox escape in a tool-using agent or code-execution environment. Passages cover insider escape strategy and phishing/macro-based initial access, not AI sandbox escapes.",
+    "verified": false,
+    "flag": ""
+  },
+  "N21": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage addresses agent or sandbox weak isolation being used to run attacker-chosen code. Passages concern macro blocking and phishing payloads on endpoints, not AI sandboxes.",
+    "verified": false,
+    "flag": ""
+  },
+  "N22": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#190",
+    "quote": "impeded attackers’ ability to leverage this technique for code execution following initial access.",
+    "reason": "Passages show attackers pursue code execution after initial access and adapt payloads, which supports general escalation ingredients, but none describes a kernel or container runtime escape from a sandbox.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N23": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#122",
+    "quote": "Volt Typhoon appears to prioritize obtaining valid credentials by extracting the Active Directory database file (NTDS.dit).",
+    "reason": "Advisory describes actual credential compromise by a nation-state actor, including LSASS dumping and insecure stored credential harvesting, establishing this branch as an observed technique.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N24": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#14",
+    "quote": "Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",
+    "reason": "Advisory documents actors obtaining valid administrator credentials and using them to move laterally. It is not specific to datacenter AI systems, so this is documented for generic operator credential theft.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N25": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#193",
+    "quote": "Attackers posed as Help Desk or IT support staff and persuaded users",
+    "reason": "Microsoft reports social engineering of users via Teams impersonating IT support, and Mandiant reports help-desk social engineering to reset privileged accounts. Insider recruitment is not documented here, so the social engineering half is documented.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N26": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes bribing or coercing an insider to disclose login credentials. Passages discuss credential dumping (Mimikatz, LSASS, NTDS.dit) and insider threat definitions only, with no described bribery or coercion step.",
+    "verified": false,
+    "flag": ""
+  },
+  "N27": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#198",
+    "quote": "The attackers pretended to be members of the organization’s of including a malicious attachment, which may be defeated Human Resources department in order to persuade targeted by scanning, attackers have started to include hyperlinks to users to access a spoofed O365 login page hosted on a second-stage payloads.",
+    "reason": "Passage describes attackers luring users to a spoofed O365 login page on a look-alike domain to harvest credentials and MFA codes. This supports the spoofed login ingredient, but the target is general users rather than a privileged administrator, so it is plausible rather than documented.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N28": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#33",
+    "quote": "Mimikatz is a credential dumping tool and Volt Typhoon actors use it to obtain credentials.",
+    "reason": "Advisory documents Volt Typhoon stealing credentials from privileged systems via LSASS dumping and Mimikatz, and extracting NTDS.dit from domain controllers, which are privileged authentication secrets.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N29": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes extracting service account secrets from CI/CD pipelines or configuration repositories. The closest passages cover gMSA and service account hardening, not pipeline or repo secret extraction.",
+    "verified": false,
+    "flag": ""
+  },
+  "N30": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#251",
+    "quote": "Organizations should audit their cloud accounts and establish a program to remove any access keys, especially “root” or “superuser” access keys, and move towards modern role-based programmatic access secrets.",
+    "reason": "Passage shows long-lived cloud access keys are a known exposure and a target of abuse, supporting the ingredients. It does not describe capturing keys from logs, notebooks, or training scripts specifically.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N31": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#238",
+    "quote": "The email lured the targeted user to click a link and enter their credentials to access protected information. Once in possession of the username and password, the attacker triggered a MFA push notification, which the targeted user accepted.",
+    "reason": "Passage describes capturing credentials through a lure and then reusing them with MFA push to act as the user, matching the AND structure. The authentication path compromise here is via phishing rather than a distinct path, so it is plausible.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N32": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#27",
+    "quote": "The actors used this DLL with MiniDump and the process ID of the Local Security Authority Subsystem Service (LSASS) to dump the LSASS process memory [T1003.001] and obtain credentials",
+    "reason": "Advisory documents actors gaining a foothold on hosts and dumping credentials, but the passage describes credential dumping rather than gaining a foothold on an engineer's workstation or jump host specifically. Phishing with credential capture on user endpoints in MSFT/Mandiant passages supports the foothold ingredient, so plausible is the stricter fit.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N33": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#235",
+    "quote": "the attacker can capture the access token returned to the user.",
+    "reason": "Mandiant documents AiTM campaigns capturing session tokens, and the advisory documents LSASS memory dumping that yields hashes for the current user's credentials. Both establish session or cached credential capture as an established technique.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N34": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "MSFT_DDR24#193",
+    "quote": "sent a two-factor authentication request via Skype to phish users. Microsoft has observed threat",
+    "reason": "Passage describes threat actors bypassing the second factor in practice: MFA approval requests sent to phish users, and SIM swapping to receive MFA codes, both real observed activity.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N35": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#183",
+    "quote": "End-run MFA protection by intercepting security codes using stolen phone numbers, barraging users with MFA notifications until they approve",
+    "reason": "Directly describes intercepting one-time codes and push approvals (MFA fatigue) as observed attacks.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N36": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#223",
+    "quote": "Hardware keys Physical devices compatible with the FIDO2 or U2F standard, which use public-key cryptography with supported cloud authentication services.",
+    "reason": "Passages describe authenticator types and that TOTP seed theft and cloud-synced TOTP takeover occur, but no passage describes obtaining a victim's authenticator via supply-chain or device-enrollment compromise.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N37": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#249",
+    "quote": "The key material never leaves the hardware boundary of the TPM, so it cannot be stolen by malware on the device.",
+    "reason": "Passages describe hardware-bound keys and the protections against theft, supporting the difficulty of key theft; no passage documents forging or stealing authentication keys from infrastructure in practice, so this is plausible at most.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N38": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes stealing code-signing or device-attestation keys from build infrastructure or key management systems.",
+    "verified": false,
+    "flag": ""
+  },
+  "N39": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes obtaining signing key material from a vendor, contractor, or HSM provider.",
+    "verified": false,
+    "flag": ""
+  },
+  "N40": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#477",
+    "quote": "an insider threat is when a current or former employee, contractor, or business partner, who has or had authorized access to an organization's network systems",
+    "reason": "Passages establish that contractors and business partners with trusted access are a recognized threat vector; no passage documents a third-party credential abuse incident in the MFA-bypass context.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N41": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#206",
+    "quote": "Storm-0501 attacked Azure environments using the AADInternals tool to federate attacker-owned domains within compromised tenants",
+    "reason": "Shows abuse of trusted identity relationships in managed cloud environments; however, no passage describes reusing credentials held by a managed-service or outsourced maintenance provider specifically.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N42": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#154",
+    "quote": "After compromising an account, attackers aim to move laterally within the organization, targeting multiple users to either gain access to high-privilege accounts",
+    "reason": "Passages describe attackers compromising accounts and moving laterally to high-privilege accounts, supporting the ingredients of credential compromise, but none specifically describes compromising a vendor remote-support account with standing access.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N43": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#94",
+    "quote": "Lock or limit set points in control processes to reduce the consequences of unauthorized controller access.",
+    "reason": "Passages discuss unauthorized access to controllers and access control systems as targets, supporting that undermining access control is a recognized concern, but do not describe the OR-node undermining step itself as a general attack category.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N44": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#79",
+    "quote": "Consider using a privileged access management (PAM) solution to manage access to privileged accounts and resources",
+    "reason": "Passage describes privileged access management controls against abuse of privileged credentials, implying defeating those management layers is a known threat, but it does not document an attacker defeating access control policy layers to gain entry.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N45": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#119",
+    "quote": "Microsoft has observed various techniques to disable or otherwise tamper with security policies, including Windows Registry modifications",
+    "reason": "Documents observed tampering with security policy settings, supporting the tampering step; but no passage covers tampering with an access control policy store with undetected enforcement, so the AND combination is not directly documented.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N46": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#119",
+    "quote": "to gain access to privileged accounts within a compromised environment so they can use elevated privileges to configure any policy",
+    "reason": "Passage describes attackers gaining privileged access to configure policy in compromised environments, which supports obtaining administrative rights on management servers, though not specifically an identity or policy management server.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N47": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes modifying access rules so a controlled identity receives unreviewed entry; the passages address only general hardening and monitoring.",
+    "verified": false,
+    "flag": ""
+  },
+  "N48": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes subverting an access control vendor's update channel to ship a weakened build; MSFT_DDR24#328 discusses update control generally but not this attack.",
+    "verified": false,
+    "flag": ""
+  },
+  "N49": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#328",
+    "quote": "For a clean, seamless software update, all these elements need to be controlled so that devices continue to operate as expected",
+    "reason": "Passage discusses software update and supply-chain control concerns for vendors, supporting the plausibility of build pipeline compromise as an ingredient, but does not document a pipeline compromise inserting a modified component.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N50": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#328",
+    "quote": "Vendors often suggest upgrading to the next version as a solution to vulnerabilities found in the current version",
+    "reason": "Passages describe update-chain complexity and datacenter firmware version mismatch outages, supporting the update pipeline as a weak point, but no passage describes an attacker exploiting lax signature validation in a datacenter. The quoted sentence is truncated in the passage; the verbatim quote here is taken as written in the passage text, so it may not be an exact match and should be checked.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N51": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#79",
+    "quote": "PAM solutions can also log and alert usage to detect any unusual activity",
+    "reason": "Passages recommend logging and monitoring of privileged access, which implies that logs exist to reveal misuse, but none describes an attacker abusing logging to hide access control changes.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N52": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages describe access control and UAM/UBA monitoring systems that send alerts, but none describes suppressing or delaying log forwarding to a SOC.",
+    "verified": false,
+    "flag": ""
+  },
+  "N53": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages mention access control systems tracking entries and PAM logging, but none describes altering badge or access audit records.",
+    "verified": false,
+    "flag": ""
+  },
+  "N54": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages discuss access control systems generally and recommend controller integrity checks, but none describes exploiting physical access control hardware or its integration.",
+    "verified": false,
+    "flag": ""
+  },
+  "N55": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes implanting backdoors in access control readers or controllers during manufacturing or procurement.",
+    "verified": false,
+    "flag": ""
+  },
+  "N56": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages recommend limiting remote program mode on controllers, but none describes a maintenance or override mode left enabled by an installer.",
+    "verified": false,
+    "flag": ""
+  },
+  "N57": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#94",
+    "quote": "Implement integrity checks of controller process logic against a known good baseline",
+    "reason": "The Volt Typhoon advisory documents adversaries compromising OT controllers reachable from IT networks, supporting the access path, but no passage specifically describes exploiting unpatched door controller firmware.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N58": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes gaining a trusted maintenance or contractor identity accepted by an access control system for remote changes. Passages cover generic controller-change defenses and insider definitions, not this step.",
+    "verified": false,
+    "flag": ""
+  },
+  "N59": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#69",
+    "quote": "Audit Enterprise Applications for recently added applications and examine the API permissions assigned to each.",
+    "reason": "Passage covers eviction and hardening of remote access tools and enterprise applications, supporting the ingredients of a persistent remote-access channel, but does not describe a vendor service account being abused for this step.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N60": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#18",
+    "quote": "Volt Typhoon actors have been observed testing access to domain-joint OT assets using default OT vendor credentials",
+    "reason": "Shows actors using vendor credentials against OT assets, supporting the ingredient of obtaining vendor privileged credentials, but not specifically through a compromised contractor.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N61": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages only define malware categories and insider-threat tooling; none describes bypassing the primary security system altogether as an attack approach.",
+    "verified": false,
+    "flag": ""
+  },
+  "N62": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes reaching protected AI compute or weights while avoiding the primary control stack. Passages cover malware taxonomy and generic insider guidance only.",
+    "verified": false,
+    "flag": ""
+  },
+  "N63": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#73",
+    "quote": "he disabled the entry gates to the plant to delay emergency response to the facility",
+    "reason": "Shows an insider disabling physical entry controls at a critical facility, which supports the ingredient of defeating physical perimeter controls, though not evasion of authorization specifically.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N64": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage addresses unmonitored utility, construction, or maintenance entrances or perimeter coverage gaps.",
+    "verified": false,
+    "flag": ""
+  },
+  "N65": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes tailgating through a controlled entry point. Passages mention badge and access devices only in definitional or tool-description terms.",
+    "verified": false,
+    "flag": ""
+  },
+  "N66": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes reaching a restricted hall via a non-standard path and then defeating local physical safeguards; the passages concern cyber intrusion, insider indicators, and generic attack-path prioritization.",
+    "verified": false,
+    "flag": ""
+  },
+  "N67": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#63",
+    "quote": "Volt Typhoon has been observed downloading comsvcs.dll to a non-standard folder (this file is normally found in the System32 folder).",
+    "reason": "Documents adversaries using non-standard paths and routes within networks, which supports the routing-around-monitoring ingredient, but no passage describes a physical roof, cable tray, or utility corridor bypass of a hall entrance.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N68": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#119",
+    "quote": "Microsoft has observed various techniques to disable or otherwise tamper with security policies, including Windows Registry modifications",
+    "reason": "Shows documented tampering with security controls to disable protections, supporting the defeat-sensor ingredient in a logical rather than physical sense; no passage covers defeating physical environmental or tamper sensors.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N69": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_VoltTyphoon#93",
+    "quote": "Segment OT assets from IT environments by [CPG 2F]: Denying all connections to the OT network by default unless explicitly allowed",
+    "reason": "Describes segmentation paths that define the monitored architecture and implies unmonitored paths exist, but no passage documents an actual path outside monitored security architecture being used.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N70": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#115",
+    "quote": "Once the attacker is in the network, they tamper with security products or devices in the network, underscoring the need for organizations to enroll devices into management, or exclude unmanaged devices from the network.",
+    "reason": "Supports that unmanaged devices and segments are an exposure attackers exploit, but no passage describes exploiting building management or out-of-band segments bypassing the firewall stack specifically.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N71": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#239",
+    "quote": "As such, the attackers gained unmonitored access to a trusted system inside of the organization's virtual network or virtual private cloud, which they then use to progress their intrusion.",
+    "reason": "Describes attackers creating unmonitored VMs inside the victim's virtual network to gain access outside security tooling, matching an unmonitored path terminating inside the network; vendor remote-access specifically is not described.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N72": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#237",
+    "quote": "forgetting about the access controls. ... the unfortified wall adjacent to the parking lot. The burglar won't be discouraged by the lock—they'll just find one of the alternate pathways",
+    "reason": "Analogy describing alternate physical-style pathways that skip controls supports the concept, but no passage documents obtaining datacenter hardware access via a bypass.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N73": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes intercepting hardware or spare-parts shipments before they reach a secured receiving area; the MSFT passages discuss supply chain or OT firmware, not interception.",
+    "verified": false,
+    "flag": ""
+  },
+  "N74": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "None of the passages describe exploiting weak controls on a co-located tenant or colocation provider space. MSFT_DDR24#234 and #237 discuss lateral movement and shadow IT generally, and Mandiant #248 discusses device-based access policies, none of which address physical colocation sharing or co-tenant exploitation.",
+    "verified": false,
+    "flag": ""
+  },
+  "N75": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "Mandiant_MTrends24#261",
+    "quote": "attackers have leveraged AI to become more efficient, shy of both attacker and defender",
+    "reason": "The passage says attackers have used AI and that Mandiant red-teams AI-related detection, which supports AI-specific attack vectors as a category. It does not describe a specific AI-targeted attack step, so this is only plausible at the OR-node level.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N76": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes theft or exfiltration of frontier model weights. Mandiant #261 mentions attackers developing their own models but not stealing weights, and the other passages cover DDoS, credentials, and general intrusion vectors.",
+    "verified": false,
+    "flag": ""
+  },
+  "N77": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes training data poisoning or pipeline compromise. MSFT_DDR24#452 mentions the need for accurate and lawful training data in regulation only, which does not describe an attack.",
+    "verified": false,
+    "flag": ""
+  },
+  "N78": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#363",
+    "quote": "Generative AI is one of the most impactful technological shifts of the past several decades.",
+    "reason": "The passage describes how deployed generative AI systems receive crafted inputs (prompts), which supports the input-manipulation mechanism. It does not document a safeguard bypass, so it is only plausible.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N79": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage addresses tampering with model checkpoints or artifacts. The passages cover DDoS, alignment, and general intrusion, with no mention of artifact integrity attacks.",
+    "verified": false,
+    "flag": ""
+  },
+  "N80": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes extracting proprietary model information such as through model-extraction queries. MSFT_DDR24#365 covers AI function calls and data access but not model extraction through interfaces.",
+    "verified": false,
+    "flag": ""
+  },
+  "N81": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#140",
+    "quote": "Exploits for these devices are exceedingly valuable to attackers, primarily because they typically require no user interaction to succeed",
+    "reason": "Supports the gain-access half: exploits on poorly monitored devices let attackers reach environments and remain undetected for long periods. Nothing addresses weight storage specifically or moving weights out, so it is plausible at most.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N82": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "Mandiant_MTrends24#239",
+    "quote": "attackers using credentials that were stored poorly to gain access to cloud environments",
+    "reason": "Passage documents attackers gaining access to cloud environments via poorly stored credentials and reused stolen credentials, supporting the credential-compromise ingredient; no passage addresses a privileged engineer account or insider accessing model weight stores specifically.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N83": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#140",
+    "quote": "If an attacker possesses an exploit for a zero-day vulnerability on these devices, they are often able to gain access to a target environment and remain undetected for an extended period of",
+    "reason": "Passage supports edge-device exploitation as a route into environments, but says nothing about model-serving systems or checkpoint replication.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N84": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes exfiltrating model weights via covert channels or bulk transfer past egress monitoring; the passages cover DDoS, identity attacks and general intrusion vectors only.",
+    "verified": false,
+    "flag": ""
+  },
+  "N85": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages mention data poisoning only as a named risk in a generic list; none describes injecting backdoored samples into training or fine-tuning corpora.",
+    "verified": false,
+    "flag": ""
+  },
+  "N86": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage addresses compromising data-labeling or RLHF vendors to bias preference data.",
+    "verified": false,
+    "flag": ""
+  },
+  "N87": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#374",
+    "quote": "most “jailbreak” attacks can be summarized as “social engineering works against generative AI.”",
+    "reason": "Passage states that jailbreak attacks using crafted inputs are an established technique against generative AI safety behavior, matching the node's crafted-prompt bypass.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N88": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#366",
+    "quote": "the only way the AI system can access outside data. Such skills are natural points for controls since they are the only way the AI system can access outside documents",
+    "reason": "Passage describes retrieval and skill-based access to external content as the channel an AI system uses, which is the injection surface; it does not describe planting hidden triggers.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N89": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes gaining write access to an artifact registry or silently replacing a model checkpoint.",
+    "verified": false,
+    "flag": ""
+  },
+  "N90": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages discuss AI use in defense and threat amplification generally; none describes distillation queries against an API to replicate model capability.",
+    "verified": false,
+    "flag": ""
+  },
+  "N91": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "Mandiant_MTrends24#21",
+    "quote": "Attackers have also abused service providers and technology organizations to facilitate third-party compromises or to obtain access to data or networks belonging to many organizations through a single compromise.",
+    "reason": "Passage describes attackers actually obtaining access to data or networks via supply-chain/service-provider compromise, an established real-world practice.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N92": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_VoltTyphoon#24",
+    "quote": "Volt Typhoon actors commonly exploit vulnerabilities in networking appliances such as those from Fortinet, Ivanti Connect Secure (formerly Pulse Secure), NETGEAR, Citrix, and Cisco [T1190].",
+    "reason": "Shows state actors gaining network access through appliance exploitation, but no passage addresses frontier AI datacenters or model weights specifically.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N93": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "Mandiant_MTrends24#177",
+    "quote": "enabling them to conduct their espionage activities undetected for more than eight months.",
+    "reason": "Supports long-dwell undetected access in a network, but no passage describes exfiltrating model artifacts from a specific segment.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N94": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_VoltTyphoon#24",
+    "quote": "Once initial access is achieved, Volt Typhoon actors typically shift to establishing persistent access [TA0003].",
+    "reason": "Documents establishing foothold after initial access in critical infrastructure, but not inside a model-weight storage segment.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N95": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "Mandiant_MTrends24#177",
+    "quote": "UNC4841 deployed a wide range of second-stage backdoors specifically tailored to Barracuda ESGs to establish long-term access",
+    "reason": "Shows lateral progression from edge appliances into internal environments, though not into a research or training cluster.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N96": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#24",
+    "quote": "In one confirmed compromise, Volt Typhoon actors likely obtained initial access by exploiting CVE-2022-42475 in a network perimeter FortiGate 300D firewall that was not patched.",
+    "reason": "Documents exploitation of unpatched network infrastructure to bridge in, but not a BMC or storage controller bridging into a compute cluster.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N97": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#93",
+    "quote": "Closely monitor all connections into OT networks for misuse, anomalous activity, or OT protocols.",
+    "reason": "Advisory recommends egress and boundary monitoring, implying such monitoring can be a control; passages do not document evading it.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N98": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes exfiltrating model weights over a sanctioned model-sharing or cloud sync channel. Passages cover sensitive-data sectors and general insider/data-security guidance only.",
+    "verified": false,
+    "flag": ""
+  },
+  "N99": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes splitting exfiltration into low-volume transfers to evade DLP. The MSFT DLP passages discuss defensive governance, not evasion of detection by weight exfiltration.",
+    "verified": false,
+    "flag": ""
+  },
+  "N100": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages mention attackers using service providers for access to many organizations via one compromise, but none describe a cross-tenant or shared-infrastructure datacenter weakness being exploited.",
+    "verified": false,
+    "flag": ""
+  },
+  "N101": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes a hypervisor or container isolation exploit reading another tenant's storage volumes.",
+    "verified": false,
+    "flag": ""
+  },
+  "N102": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes accessing object storage or checkpoint buckets via misconfigured permissions. Passages only recommend securing sensitive data stores generally.",
+    "verified": false,
+    "flag": ""
+  },
+  "N103": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#24",
+    "quote": "Volt Typhoon actors commonly exploit vulnerabilities in networking appliances such as those from Fortinet, Ivanti Connect Secure",
+    "reason": "The advisory documents actors compromising the network perimeter (e.g., a FortiGate firewall exploited via CVE-2022-42475) to gain initial access, which is the perimeter-compromise step described in the node.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N104": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#14",
+    "quote": "Volt Typhoon typically gains initial access to the IT network by exploiting known or zero-day vulnerabilities in public-facing network appliances (e.g., routers, virtual private networks [VPNs], and firewalls)",
+    "reason": "The advisory documents exploitation of VPN and remote access appliances as an established technique and VPN-based follow-on connection, matching compromising the remote access gateway.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N105": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#21",
+    "quote": "Attackers have also abused service providers and technology organizations to facilitate third-party compromises or to obtain access to data or networks belonging to many organizations through a single compromise.",
+    "reason": "Shows attackers abusing service provider access into many organizations, supporting the trusted third-party pathway, but no passage describes a monitoring or MSP link specifically being used into internal networks.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N106": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#24",
+    "quote": "Volt Typhoon actors commonly exploit vulnerabilities in networking appliances such as those from Fortinet, Ivanti Connect Secure (formerly Pulse Secure), NETGEAR, Citrix, and Cisco",
+    "reason": "Describes actual exploitation of internet-facing appliances (FortiGate CVE-2022-42475 compromise) by a state actor; supports exploiting internet-facing services for initial access, though the lab/notebook/experiment-tracking platform target is not named.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N107": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#21",
+    "quote": "Attackers have also abused service providers and technology organizations to facilitate third-party compromises or to obtain access to data or networks belonging to many organizations through a single compromise.",
+    "reason": "Shows attackers reaching data/networks via third-party and service-provider paths, but no passage describes tapping data in transit between sites or to cloud/partner endpoints.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N108": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes intercepting inter-site replication links, carriers, or fiber-adjacent paths.",
+    "verified": false,
+    "flag": ""
+  },
+  "N109": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "Mandiant_MTrends24#245",
+    "quote": "UNC3944 gained administrative access to Entra ID (formerly Azure AD) to configure a rogue federated identity provider, which allowed them to execute golden SAML attacks.",
+    "reason": "Documents compromise of cloud identity infrastructure used for data access, supporting cloud endpoint compromise; passage does not specifically address unencrypted dataset transfers.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N110": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#150",
+    "quote": "Access control systems – track, control, and watch and blocks unauthorized access and movement within and around facilities.",
+    "reason": "Describes physical access control systems and their monitoring, implying physical access pathways exist, but no passage describes an actual unauthorized physical intrusion into systems.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N111": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes unescorted physical access to a datacenter room with AI accelerators or weight storage; the cited passages are generic insider-threat and zero-day material.",
+    "verified": false,
+    "flag": ""
+  },
+  "N112": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes entering a facility perimeter and reaching a target hall undetected; cited passages concern insider programs and credential abuse.",
+    "verified": false,
+    "flag": ""
+  },
+  "N113": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes bypassing badge verification at a perimeter route; the access-control passage describes controls, not bypass of them.",
+    "verified": false,
+    "flag": ""
+  },
+  "N114": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages define insiders and mention access control and monitoring of facility movement, but none describes tailgating through a staff entrance during shift change.",
+    "verified": false,
+    "flag": ""
+  },
+  "N115": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages define contractors and vendors as insiders with badges, but none describes visitor passes accepted without per-person identity checks.",
+    "verified": false,
+    "flag": ""
+  },
+  "N116": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage addresses loading docks, delivery routes, or mantrap bypass; the Mandiant and Microsoft passages concern zero-days and social engineering, not physical entry.",
+    "verified": false,
+    "flag": ""
+  },
+  "N117": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#150",
+    "quote": "systems employ technology to track, control, and monitor facility access and the physical movements of people.",
+    "reason": "Describes the hall-level access control systems that an attacker would need to defeat, but no passage describes defeating them once inside.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N118": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#191",
+    "quote": "Regardless of the technique, social engineering remains a constant threat that ultimately cannot be fully mitigated via technology.",
+    "reason": "Supports social engineering as a persistent technique for obtaining credentials, but does not describe cloning a badge or biometric credential.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N119": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages describe access control systems in general but none describes a reader accepting stale or revoked credentials.",
+    "verified": false,
+    "flag": ""
+  },
+  "N120": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#477",
+    "quote": "uses that access to compromise the confidentiality, integrity, or availability of the organization’s network systems, data, or premises, whether or not out of malicious intent.",
+    "reason": "Establishes that insiders with authorized premises access can use it to compromise facilities, which is the basis for an insider admitting an attacker, though no passage describes an insider escorting an outside attacker.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N121": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#38",
+    "quote": "The potential for an individual who has or had authorized access to an organization’s assets to use their access, either maliciously or unintentionally,",
+    "reason": "Supports that cleared or authorized insiders can be the access channel, but no passage describes recruiting or coercing an employee to admit an attacker.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N122": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#33",
+    "quote": "A person given a badge or access device identifying them as someone with regular or continuous access (e.g., an employee or member of an organization, contractor, vendor, janitor, repairman)",
+    "reason": "Passage establishes that contractors with badge access are insiders with authorized physical access, supporting the access ingredient; it does not describe an embedded operative being placed or planted.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N123": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#150",
+    "quote": "systems employ technology to track, control, and monitor facility access and the physical movements of people",
+    "reason": "Passages describe access control and monitoring of facilities, which implies physical access channels exist, but none describes gaining system access through remote-hands or maintenance channels.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N124": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#9",
+    "quote": "A maintenance technician cuts network server wires and starts a fire, sabotaging operations",
+    "reason": "Passage shows a maintenance technician with physical access to servers acting maliciously, supporting the insider-via-maintenance ingredient; it does not describe compromising a third-party engineer.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N125": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage addresses vendor remote-hands ticket processes or unverified power-cycle or component-swap requests.",
+    "verified": false,
+    "flag": ""
+  },
+  "N126": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#150",
+    "quote": "Privileged Access Management technologies – prevent insiders from accessing certain other systems, applications",
+    "reason": "Passages describe privileged access controls meant to block local access, supporting that local console access is a relevant control target; no passage documents a local console data extraction.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N127": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#257",
+    "quote": "Attaching an unidentified device to a workstation (USB, external hard drive)",
+    "reason": "Passage documents insider attaching devices to unattended workstations and copying data locally, supporting the local-access ingredient; brief access to an unlocked rack is not specifically described.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N128": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "Mandiant_MTrends24#241",
+    "quote": "Attackers have employed malicious use of the Serial Console on Azure VMs to install third-party remote management software",
+    "reason": "Documents attackers abusing a serial console for administrative access to VMs, which is an analogous management-channel abuse; no passage covers physical BMC, serial, or debug headers.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N129": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#150",
+    "quote": "Data loss prevention – can fully integrate into an organization's IT architecture",
+    "reason": "Passages describe controls on removable devices and storage, supporting the existence of off-datacenter storage media risk; no passage documents physical theft of such media.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N130": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes interception or diversion of decommissioned drives or spare parts during transport or disposal. CISA_Insider#150 only covers general facility access control tools, which are defensive and do not describe this step.",
+    "verified": false,
+    "flag": ""
+  },
+  "N131": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes accessing backup tapes or replicated storage at an off-site facility. The CISA and Mandiant passages address insider detection and intrusion lifecycle, not off-site storage weaknesses.",
+    "verified": false,
+    "flag": ""
+  },
+  "N132": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "MSFT_DDR24#50",
+    "quote": "Threat actors from Russia, China, Iran, and North Korea pursued access to IT products and services, in part to conduct supply chain attacks against government and other sensitive organizations.",
+    "reason": "Microsoft reports state actors actively conducting supply chain attacks against government and sensitive organizations, which establishes the branch technique as real.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N133": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#60",
+    "quote": "Iranian actors often target the IT sector to gain access to downstream customers, including those in government and the defense industrial base (DIB).",
+    "reason": "Passages show state actors pursuing IT product access for supply chain attacks, but none describes hardware supply chain compromise giving persistent access to AI datacenter systems specifically.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N134": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#327",
+    "quote": "Managing the OT software supply chain Datacenter outages caused by firmware version mismatch",
+    "reason": "Passage covers software and firmware supply chain complexity in datacenter OT, but describes update problems rather than malicious implantation. Actor-driven software supply chain attacks are documented in MSFT_DDR24#50, so the step is plausible.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N135": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#50",
+    "quote": "Threat actors from Russia, China, Iran, and North Korea pursued access to IT products and services, in part to conduct supply chain attacks against government and other sensitive organizations.",
+    "reason": "Shows state actors pursuing access through IT vendors, but not specifically compromising third-party vendors with trusted access to a datacenter.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N136": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes implanting a hardware backdoor during chip or server manufacturing or assembly. Mandiant's T1200 hardware additions figure is a rate of 0.2% and does not describe manufacturing-stage implants.",
+    "verified": false,
+    "flag": ""
+  },
+  "N137": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes tampering with hardware in transit or evading receiving inspection. The passages discuss software update risk and general supply chain attacks only.",
+    "verified": false,
+    "flag": ""
+  },
+  "N138": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes intercepting or rerouting shipments through compromised logistics or freight handlers. The only freight mention is a sector-targeting percentage in MSFT_DDR24#161, which says nothing about this attack step.",
+    "verified": false,
+    "flag": ""
+  },
+  "N139": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes attacks that exploit gaps in incoming hardware inspection or attestation. The Mandiant and Microsoft passages cover software-side initial access and update management, not hardware inspection.",
+    "verified": false,
+    "flag": ""
+  },
+  "N140": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#49",
+    "quote": "Threat actors from Russia, China, Iran, and North Korea pursued access to IT products and services, in part to conduct supply chain attacks against government",
+    "reason": "Shows nation-state actors pursuing IT product and service access for supply chain attacks, which supports the ingredients. It does not describe counterfeit or modified components inserted via a distributor or reseller.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N141": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#327",
+    "quote": "Managing the OT software supply chain Datacenter outages caused by firmware version mismatch",
+    "reason": "Shows firmware and software supply chain complexity in OT and datacenters, which is an ingredient for a trojanized update. No passage describes an actual compromise of a vendor's signing or build pipeline.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N142": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#380",
+    "quote": "Attackers insert malicious payloads",
+    "reason": "Shows attackers exploiting ecosystem and supply chain threats in AI systems, which supports the ingredients. No passage specifically describes inserting malicious code into an open-source ML or infrastructure dependency.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N143": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#326",
+    "quote": "where we control the entire supply chain and service disruptions. Therefore, security measures",
+    "reason": "Describes the datacenter update cycle of hundreds of thousands of devices updated within days, which is the delivery channel. No passage describes a malicious push that evades detection, so the AND node is only partly supported.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N144": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#334",
+    "quote": "Customer and Original Equipment Manufacturers (OEM) testing: Before an update the entire fleet simultaneously",
+    "reason": "Describes vendor trusted update pipelines and staged testing, showing the channel exists. No passage describes a malicious update being accepted through it.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N145": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#323",
+    "quote": "managing the update process is a supply chain integrity issue: managing the equipment, core software, component origin and how they changed between updates.",
+    "reason": "Frames update provenance as a supply chain integrity issue, which supports the weakness being exploitable. No passage shows verification failures being exploited in datacenter tooling.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N146": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes bribing or coercing a managed-service or facilities contractor employee for access. Passages cover supply-chain targeting and insider threat categories generically, not bribery of contractor staff.",
+    "verified": false,
+    "flag": ""
+  },
+  "N147": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#120",
+    "quote": "T1133: External Remote Services 20.3% T1566: Phishing 16.3% T1566.001: Spearphishing Attachment 5.1%",
+    "reason": "Passage shows External Remote Services and Trusted Relationship (T1199, 0.8%) as initial access techniques, and MSFT_DDR24#56 notes IT-sector targeting for supply-chain access to client networks. These support the ingredients but not a vendor remote-support path specifically; the AND structure is not evidenced.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "N148": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#14",
+    "quote": "Volt Typhoon aims to obtain administrator credentials within the network, often by exploiting privilege escalation vulnerabilities in the operating system or network services.",
+    "reason": "Shows credential-focused intrusion into IT networks as established actor behavior, supporting the ingredients of compromising a vendor's IT environment; no passage describes harvesting a vendor's remote-access credentials specifically.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "N149": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "Mandiant_MTrends24#186",
+    "quote": "Similarly, thoroughly evaluating the security practices and network requirements for vendors prior to deploying hardware or software into the environment allows defenders to build a",
+    "reason": "Passage addresses vendor access risk and monitoring of non-standard vendor use, supporting that unmonitored vendor access is a recognized exposure. It does not describe an attacker using standing vendor VPN or jump-host access without session monitoring.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N150": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes planting a compromised contractor or subcontractor in a datacenter-access role. The supply-chain passages discuss IT-sector targeting generally, not placement of insiders via contractors.",
+    "verified": false,
+    "flag": ""
+  },
+  "N151": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#154",
+    "quote": "Strict third-party vetting procedures 87 43% Threat intelligence sharing 85 42% Privileged access management (PAM) 80 39%",
+    "reason": "Shows insider threat is a recognized category with established counter-measures, supporting the human intelligence branch as a real threat vector. No passage documents a human-intelligence theft of model weights specifically.",
+    "verified": false,
+    "flag": "passage_not_offered"
+  },
+  "N152": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#154",
+    "quote": "Strict third-party vetting procedures 87 43% Threat intelligence sharing 85 42% Privileged access management (PAM) 80 39%",
+    "reason": "Insider threat guidance establishes trusted-insider access as a recognized route to sensitive systems, supporting the ingredients. No passage describes an insider obtaining privileged access to frontier model weights or training infrastructure.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N153": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#239",
+    "quote": "Flagging large downloads, file transfers, or other forms of data exfiltration",
+    "reason": "Passage describes insider data exfiltration as a monitored behavior, supporting that exfiltration by an insider is a known pattern. It does not document a recruited insider moving weights out of a facility, and the AND recruitment step is not evidenced.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N154": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages describe insider threat indicators and a water plant sabotage case, but none describes bribing or coercing an employee to obtain weight-access permissions.",
+    "verified": false,
+    "flag": ""
+  },
+  "N155": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_Insider#239",
+    "quote": "Flagging large downloads, file transfers, or other forms of data exfiltration",
+    "reason": "Passage describes detection tools meant to catch exfiltration, implying exfiltration past controls is a known concern; it does not describe an insider evading DLP with legitimate access.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N156": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "Passages discuss vetting prior to hiring and insider management but none describes planting a sleeper employee via a fabricated or cover identity.",
+    "verified": false,
+    "flag": ""
+  },
+  "N157": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#372",
+    "quote": "Did the abuser use organizational resources to harm or threaten a family member?",
+    "reason": "Passages describe insider misuse of organizational resources in general, but no passage addresses exploiting a non-coerced staff member's access to steal model weights; this is only a loosely related ingredient.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N158": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_Insider#260",
+    "quote": "\"Disgruntled\" employee • Unauthorized data download to/from • Use of excessive access privilege home",
+    "reason": "The SEI list of frequently observed insider indicators explicitly identifies disgruntled employees and unauthorized data exports, supporting the disgruntled-insider-sells-access pathway, though not a sale per se.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N159": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#433",
+    "quote": "Those who perpetrate violence or steal data or secrets often leak their plans or grievances.",
+    "reason": "Passage states that insiders who steal data or secrets often leak grievances, supporting the ideologically motivated insider pathway as an ingredient, but does not describe a leak of model weights.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N160": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#233",
+    "quote": "attackers lure users into providing credentials and using innovative methods to circumvent MFA",
+    "reason": "Reports describe real social engineering campaigns, including UNC3944 calling help desks to reset passwords for elevated-privilege users, to obtain credentials.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N161": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#198",
+    "quote": "Midnight Blizzard conducts targeted social engineering over Microsoft Teams in an effort to gain access to credentials",
+    "reason": "Describes real spear-phishing and pretexting-style impersonation of users to helpdesks to obtain password resets or register MFA devices, matching the pretexting-for-access step.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N162": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#233",
+    "quote": "placing phone calls to the targeted organization’s help desks to reset a user’s password or MFA device",
+    "reason": "Passage describes UNC3944 calling help desks to reset passwords or MFA devices, a real-world instance of exploiting help-desk processes to reset another employee's access.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N163": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#342",
+    "quote": "Microsoft uses advanced tools and capabilities to monitor, analyze, and attribute support democratic malicious activities or campaigns",
+    "reason": "Passages discuss insider-threat programs and vendor/contractor behavior expectations but do not describe placing a covert agent among contractors, visitors, or cleared personnel; the closest support is general insider-threat framing, so only plausible ingredients exist, and the cited quote is weakly related.",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "N164": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes inserting an agent as a contractor via a shell subcontracting firm; CISA passages only mention vendor and contractor behavior expectations.",
+    "verified": false,
+    "flag": ""
+  },
+  "N165": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#410",
+    "quote": "Influence operations have been used throughout history by both state and non-state actors to shape public opinion and achieve strategic goals.",
+    "reason": "Passages show state actors conducting espionage and influence activity and CISA defines espionage, but none describes using a foreign-national or dual-affiliated researcher to pass information; this is an ingredient-level match only.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N166": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#350",
+    "quote": "collection and analysis of available information gathered from all potential sources, including the person of concern, coworkers or associates, family or neighbors",
+    "reason": "Passage shows family and associates are recognized as sources of insider-related information, establishing the access ingredient, but does not document coercion of family members to obtain cooperation.",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "N167": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "No passage describes leveraging a family member in another state to force an employee's compliance; the domestic-violence passages concern workplace management, not coercion for insider cooperation.",
+    "verified": false,
+    "flag": ""
+  },
+  "N168": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#123",
+    "quote": "impersonating employees or members on phone calls to trick technical administrators into performing password resets or resetting multifactor authentication (MFA) methods.",
+    "reason": "Passage documents actors gaining sustained knowledge of cloud environments and security controls and using help-desk impersonation, supporting the ingredients; however, it does not document a full AND-chain of sustained inside knowledge used to time an operation.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N169": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "CISA_VoltTyphoon#95",
+    "quote": "Create and regularly exercise an incident response plan. Regularly test manual controls so that critical functions can be kept running",
+    "reason": "Advisory describes organizations' incident response and control planning, showing what such internal documentation covers, but does not document an insider supplying it to an attacker.",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "N170": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#123",
+    "quote": "or members on phone calls to trick technical administrators into performing password resets or",
+    "reason": "The passages document human-intelligence-style social engineering (impersonating employees, trickery of administrators) used to gain access, which supports the ingredients of an informant-based approach, but none describes learning staffing rotations or on-call patterns through an informant to time an operation. Grade is plausible, not documented, because the exact step of using an informant to learn rotations is not described.",
+    "verified": false,
+    "flag": "quote_not_found"
+  }
+}

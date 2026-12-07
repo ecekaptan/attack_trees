@@ -1,0 +1,96 @@
+{
+  "attack_sets": 86,
+  "residual_attack_sets": 1,
+  "root_reachable_with_sl5": true,
+  "residual_examples": [
+    [
+      "Run large-scale distillation queries against the API to replicate capability."
+    ]
+  ],
+  "leaves_without_any_control": [
+    "N90"
+  ],
+  "control_importance": [
+    {
+      "control_id": "AU-9",
+      "attack_sets_opened_if_removed": 2
+    },
+    {
+      "control_id": "IA-5",
+      "attack_sets_opened_if_removed": 2
+    },
+    {
+      "control_id": "IA-2",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "MP-6",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "PE-3(8)",
+      "attack_sets_opened_if_removed": 1
+    }
+  ],
+  "greedy_min_control_set": [
+    {
+      "control_id": "PE-2(3)",
+      "newly_blocked": 21
+    },
+    {
+      "control_id": "SC-7(21)",
+      "newly_blocked": 20
+    },
+    {
+      "control_id": "IA-2",
+      "newly_blocked": 10
+    },
+    {
+      "control_id": "SR-6",
+      "newly_blocked": 9
+    },
+    {
+      "control_id": "SI-3",
+      "newly_blocked": 5
+    },
+    {
+      "control_id": "SR-10",
+      "newly_blocked": 4
+    },
+    {
+      "control_id": "PM-12",
+      "newly_blocked": 4
+    },
+    {
+      "control_id": "IA-5",
+      "newly_blocked": 3
+    },
+    {
+      "control_id": "AU-9",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "CM-7(5)",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SC-8(1)",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SC-7",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "MP-6",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "PE-3(8)",
+      "newly_blocked": 1
+    }
+  ],
+  "branches_still_reachable": [
+    "AI-specific attack vectors"
+  ]
+}

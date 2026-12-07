@@ -1,0 +1,99 @@
+{
+  "attack_sets": 101,
+  "residual_attack_sets": 2,
+  "root_reachable_with_sl5": true,
+  "residual_examples": [
+    [
+      "Obtain weights from a downstream holder with weaker security, such as a government customer, partner, or escrow or backup site, instead of attacking the primary datacenter."
+    ],
+    [
+      "Obtain high-volume query access to the deployed model through legitimate or fake accounts.",
+      "Use model-extraction or distillation to rebuild a close functional copy from outputs."
+    ]
+  ],
+  "leaves_without_any_control": [
+    "N83",
+    "N84",
+    "N183"
+  ],
+  "control_importance": [
+    {
+      "control_id": "IA-5",
+      "attack_sets_opened_if_removed": 2
+    },
+    {
+      "control_id": "AC-3(2)",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "MP-6",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "PS-6",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SC-7",
+      "attack_sets_opened_if_removed": 1
+    }
+  ],
+  "greedy_min_control_set": [
+    {
+      "control_id": "AC-3(2)",
+      "newly_blocked": 37
+    },
+    {
+      "control_id": "SC-7(21)",
+      "newly_blocked": 16
+    },
+    {
+      "control_id": "PE-2(3)",
+      "newly_blocked": 8
+    },
+    {
+      "control_id": "IA-5",
+      "newly_blocked": 8
+    },
+    {
+      "control_id": "SR-6",
+      "newly_blocked": 7
+    },
+    {
+      "control_id": "AC-4",
+      "newly_blocked": 6
+    },
+    {
+      "control_id": "SC-28(3)",
+      "newly_blocked": 6
+    },
+    {
+      "control_id": "SI-7(10)",
+      "newly_blocked": 3
+    },
+    {
+      "control_id": "SC-13",
+      "newly_blocked": 3
+    },
+    {
+      "control_id": "SC-7",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SA-20",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "PS-6",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "MP-6",
+      "newly_blocked": 1
+    }
+  ],
+  "branches_still_reachable": [
+    "AI-specific attack vectors",
+    "Other (beyond the nine categories)"
+  ]
+}

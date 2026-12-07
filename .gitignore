@@ -1,0 +1,14 @@
+# Copyrighted source documents — not redistributed. Rebuild via: python cli.py ingest
+sources/*
+!sources/.gitkeep
+
+# Derived corpus / hand-check files that contain large verbatim source text
+results/chunks.jsonl
+results/handcheck.csv
+results/handcheck_key.csv
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+**/.DS_Store

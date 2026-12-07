@@ -1,0 +1,14 @@
+{
+  "errors": [],
+  "warnings": [
+    "N82: OR gate without children (treated as leaf)",
+    "N83: OR gate without children (treated as leaf)",
+    "N84: OR gate without children (treated as leaf)",
+    "N85: OR gate without children (treated as leaf)",
+    "N86: OR gate without children (treated as leaf)",
+    "N87: OR gate without children (treated as leaf)",
+    "N88: OR gate without children (treated as leaf)",
+    "N89: AND gate without children (treated as leaf)",
+    "N90: OR gate without children (treated as leaf)"
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "_meta": {
+    "source": "Thiergart et al. (2026), SL5 Standard for AI Security v0.1, arXiv:2605.08449, https://arxiv.org/abs/2605.08449",
+    "note": "43 controls found in arXiv v0.1. The hackathon page says 60 (59 from SP 800-53 + SR-13) — likely a newer version on sl5.org; check and add any missing. 'sl5_guidance' is a one-line paraphrase for prep; run extract_controls.py on the PDF to fill 'full_text' with the real control + guidance text before the final run. 'stream' is blank where the document does not assign one.",
+    "families": {
+      "AC": "Access Control",
+      "CM": "Configuration Management",
+      "IA": "Identification and Authentication",
+      "PE": "Physical and Environmental Protection",
+      "PM": "Program Management",
+      "PS": "Personnel Security",
+      "SA": "System and Services Acquisition",
+      "SR": "Supply Chain Risk Management",
+      "SC": "System and Communications Protection",
+      "SI": "System and Information Integrity",
+      "MP": "Media Protection",
+      "AU": "Audit and Accountability"
+    },
+    "baseline_additions_note": "IA-2, IA-5, MP-6 and AU-9 were added by hand as NIST SP 800-53 Rev 5 baseline controls. SL5 is explicitly an overlay on SP 800-53 (see arXiv v0.1 sec. \"overlay\" language) and does not restate inherited baseline families such as MP and AU or IA-2/IA-5; modelling SL5 without them wrongly reports baseline-covered steps (media sanitization, audit-log tampering, credential compromise) as SL5 gaps."
+  },
+  "controls": [
+    {
+      "id": "AC-3(2)",
+      "family": "AC",
+      "family_name": "Access Control",
+      "title": "Dual Authorization",
+      "stream": "",
+      "sl5_guidance": "Two-person approval for privileged actions, especially those touching covered models or their keys; at least one SenL-5 custodian takes part in weight operations.",
+      "full_text": ""
+    },
+    {
+      "id": "AC-4",
+      "family": "AC",
+      "family_name": "Access Control",
+      "title": "Information Flow Enforcement",
+      "stream": "Supply Chain",
+      "sl5_guidance": "All external data lands in a physically separate staging area; only data that passes screening moves inward; failures are quarantined.",
+      "full_text": ""
+    },
+    {
+      "id": "AC-4(9)",
+      "family": "AC",
+      "family_name": "Access Control",
+      "title": "Human Reviews",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Humans review quarantined data before it is cleared; depth of review scales with risk.",
+      "full_text": ""
+    },
+    {
+      "id": "AC-4(15)",
+      "family": "AC",
+      "family_name": "Access Control",
+      "title": "Detection of Unsanctioned Information",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Screen every input type models could consume for adversarial content (poisoning, jailbreaks, adversarial examples) with risk-tiered, bypass-resistant detectors.",
+      "full_text": ""
+    },
+    {
+      "id": "CM-7(5)",
+      "family": "CM",
+      "family_name": "Configuration Management",
+      "title": "Least Functionality | Authorized Software — Allow-by-exception",
+      "stream": "",
+      "sl5_guidance": "Weight Enclaves run only tested, signed code and prohibit interactive coding; unreviewed code elsewhere runs only in confined environments.",
+      "full_text": ""
+    },
+    {
+      "id": "IA-3",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "title": "Device Identification and Authentication",
+      "stream": "Machine",
+      "sl5_guidance": "Accelerators in Weight Enclaves authenticate with a hardware root of trust, authenticate each other directly, and support remote attestation of identity and boot state.",
+      "full_text": ""
+    },
+    {
+      "id": "PE-2(3)",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "title": "Restrict Unescorted Access",
+      "stream": "Physical",
+      "sl5_guidance": "Only SenL-5 custodians enter Red Zones unescorted, always in pairs; everyone else is continuously escorted and logged.",
+      "full_text": ""
+    },
+    {
+      "id": "PE-3(8)",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "title": "Access Control Vestibules",
+      "stream": "Physical",
+      "sl5_guidance": "Interlocking-door mantraps with multi-factor authentication and anti-tailgating sensors at all Red Zone entry and exit points.",
+      "full_text": ""
+    },
+    {
+      "id": "PE-19(1)",
+      "family": "PE",
+      "family_name": "Physical and Environmental Protection",
+      "title": "National Emissions Policies and Procedures",
+      "stream": "Physical",
+      "sl5_guidance": "TEMPEST countermeasures in Red Zones, including RF shielding and dedicated power conditioning.",
+      "full_text": ""
+    },
+    {
+      "id": "PM-12",
+      "family": "PM",
+      "family_name": "Program Management",
+      "title": "Insider Threat Program",
+      "stream": "Personnel",
+      "sl5_guidance": "Monitoring intensity rises with SenL level; a cross-functional program can suspend access when risk indicators appear.",
+      "full_text": ""
+    },
+    {
+      "id": "PS-2",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "title": "Position Risk Designation",
+      "stream": "Personnel",
+      "sl5_guidance": "Every position gets a Sensitivity Level (SenL-1 to SenL-5) based on access to covered models and infrastructure.",
+      "full_text": ""
+    },
+    {
+      "id": "PS-3",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "title": "Personnel Screening",
+      "stream": "Personnel",
+      "sl5_guidance": "Private-sector disclosure form at every tier, verified interviews at higher tiers, rescreening every 13–18 months by tier.",
+      "full_text": ""
+    },
+    {
+      "id": "PS-6",
+      "family": "PS",
+      "family_name": "Personnel Security",
+      "title": "Access Agreements",
+      "stream": "Personnel",
+      "sl5_guidance": "Agreement obligations rise with SenL level, from NDA up to custodian protocols and post-employment restrictions.",
+      "full_text": ""
+    },
+    {
+      "id": "SA-4",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "title": "Acquisition Process",
+      "stream": "",
+      "sl5_guidance": "Accelerator contracts specify hardware security features as functional requirements before tapeout, with pre-acceptance assessment; Weight Enclave racks need NSA 94-106 shielding.",
+      "full_text": ""
+    },
+    {
+      "id": "SA-11",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "title": "Developer Testing and Evaluation",
+      "stream": "",
+      "sl5_guidance": "Apply SP 800-161 Rev 1: counterfeit detection, component origin checks, configuration review, physical inspection.",
+      "full_text": ""
+    },
+    {
+      "id": "SA-17",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "title": "Developer Security and Privacy Architecture and Design",
+      "stream": "",
+      "sl5_guidance": "Apply SP 800-161 Rev 1; architecture preserves availability by enabling multiple supplier options.",
+      "full_text": ""
+    },
+    {
+      "id": "SA-20",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "title": "Customized Development of Critical Components",
+      "stream": "",
+      "sl5_guidance": "Where supply chain risk is unacceptable, custom-develop critical components and retain source, build scripts and tests.",
+      "full_text": ""
+    },
+    {
+      "id": "SA-21",
+      "family": "SA",
+      "family_name": "System and Services Acquisition",
+      "title": "Developer Screening",
+      "stream": "",
+      "sl5_guidance": "Screen personnel in hardware development environments; external developers receive SenL levels.",
+      "full_text": ""
+    },
+    {
+      "id": "SR-3(1)",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Diverse Supply Base",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Diversify sources for critical components to remove single points of failure; compensating controls where the market is thin.",
+      "full_text": ""
+    },
+    {
+      "id": "SR-3(3)",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Sub-Tier Flow Down",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Flow security requirements down to sub-tier suppliers (fourth and fifth parties) with due diligence.",
+      "full_text": ""
+    },
+    {
+      "id": "SR-5(2)",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Assessments Prior to Selection, Acceptance, Modification, or Update",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Before acceptance, sample-test accelerators for memory isolation, valid attestation and rejection of unsigned firmware.",
+      "full_text": ""
+    },
+    {
+      "id": "SR-6",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Supplier Assessments and Reviews",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Continuously assess all suppliers against one baseline for security, integrity, resilience and authenticity.",
+      "full_text": ""
+    },
+    {
+      "id": "SR-9",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Tamper Resistance and Detection",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Accelerator tamper protection covers everywhere plaintext exists; detection may trigger zeroization.",
+      "full_text": ""
+    },
+    {
+      "id": "SR-9(1)",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Multiple Stages of System Development Life Cycle",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Chip providers apply anti-tamper measures across design, manufacturing and integration to prevent hardware backdoors.",
+      "full_text": ""
+    },
+    {
+      "id": "SR-10",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Inspection of Systems or Components",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Physically inspect critical hardware before first use and periodically (radiography, material analysis, electrical testing).",
+      "full_text": ""
+    },
+    {
+      "id": "SR-11",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Component Authenticity",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Qualified bidder and manufacturer lists to prevent counterfeits; Trusted Foundry where government cooperation exists.",
+      "full_text": ""
+    },
+    {
+      "id": "SR-13",
+      "family": "SR",
+      "family_name": "Supply Chain Risk Management",
+      "title": "Supplier Inventory (SP 800-161)",
+      "stream": "Supply Chain",
+      "sl5_guidance": "Criticality-ranked inventory of all suppliers with identities, products and risk levels.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-7",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Boundary Protection",
+      "stream": "Network",
+      "sl5_guidance": "The SL5 Network has no external connections and no publicly accessible components.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-7(10)",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Prevent Exfiltration",
+      "stream": "Network",
+      "sl5_guidance": "Hardware-enforced bandwidth cap on Weight Enclave outbound traffic, plus monitoring and periodic exfiltration tests.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-7(21)",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Isolation of System Components",
+      "stream": "Network",
+      "sl5_guidance": "Weight Enclaves are separate physical and logical domains that talk only through managed interfaces.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-8(1)",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Cryptographic Protection (transmission)",
+      "stream": "Network",
+      "sl5_guidance": "Hardware-encrypted accelerator interconnects, end-to-end encryption at trust boundaries, two FIPS 140-3 L3 encryptors from different suppliers on inter-facility links.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-8(5)",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Protected Distribution System",
+      "stream": "Network",
+      "sl5_guidance": "All Weight Enclave traffic leaving a Red Zone uses CNSSI 7003 protected distribution.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-13",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Cryptographic Protection",
+      "stream": "Network",
+      "sl5_guidance": "Inline encryptors FIPS 140-3 Level 3 validated; other crypto per CNSSI 1253; NSA Type 1 preferred where available.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-15(3)",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Disabling and Removal in Secure Work Areas",
+      "stream": "Network",
+      "sl5_guidance": "No wireless or collaborative devices (cameras, microphones, video conferencing) in Red Zones; all equipment hardwired.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-28(3)",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Cryptographic Keys",
+      "stream": "Network",
+      "sl5_guidance": "Accelerators have a dedicated secure element for keys the host cannot access, plus hardware-fused identity keys.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-29",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Heterogeneity",
+      "stream": "Network",
+      "sl5_guidance": "At least two inline encryptors from different suppliers in series on each inter-facility link (NSA Rule of Two).",
+      "full_text": ""
+    },
+    {
+      "id": "SC-32",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "System Partitioning",
+      "stream": "Network",
+      "sl5_guidance": "Weight Enclaves form separate domains enforced by segmentation, access controls and physical isolation.",
+      "full_text": ""
+    },
+    {
+      "id": "SC-49",
+      "family": "SC",
+      "family_name": "System and Communications Protection",
+      "title": "Hardware-Enforced Separation and Policy Enforcement",
+      "stream": "Network",
+      "sl5_guidance": "Accelerators enforce memory separation from the host in hardware; the host cannot override it even with privileged access.",
+      "full_text": ""
+    },
+    {
+      "id": "SI-3",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "title": "Malicious Code Protection",
+      "stream": "Machine",
+      "sl5_guidance": "Adversarial content in model inputs (poisoned data, jailbreaks, adversarial examples) is treated as malicious code.",
+      "full_text": ""
+    },
+    {
+      "id": "SI-3(10)",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "title": "Malicious Code Analysis",
+      "stream": "",
+      "sl5_guidance": "Retain samples of detected adversarial content, share indicators, and record which detector versions screened which data so it can be re-scanned.",
+      "full_text": ""
+    },
+    {
+      "id": "SI-7(9)",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "title": "Verify Boot Process",
+      "stream": "Machine",
+      "sl5_guidance": "Accelerators verify boot integrity via hardware root of trust and store measurements for remote attestation.",
+      "full_text": ""
+    },
+    {
+      "id": "SI-7(10)",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "title": "Protection of Boot Firmware",
+      "stream": "Machine",
+      "sl5_guidance": "Accelerators accept only manufacturer-signed firmware checked against hardware-embedded keys, even if the host is compromised.",
+      "full_text": ""
+    },
+    {
+      "id": "SI-7(15)",
+      "family": "SI",
+      "family_name": "System and Information Integrity",
+      "title": "Code Authentication",
+      "stream": "Machine",
+      "sl5_guidance": "All code on accelerators is signed before execution; approved task sequences or fused kernels counter composition attacks, with continuous attestation and tamper-evident logging.",
+      "full_text": ""
+    },
+    {
+      "id": "IA-2",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "title": "Identification and Authentication (Organizational Users)",
+      "stream": "",
+      "sl5_guidance": "Uniquely identify and authenticate organizational users and associate that identity with their actions; enforce phishing-resistant multi-factor authentication for access to systems, networks, and covered-model environments. Inherited from the NIST SP 800-53 high-security baseline that SL5 overlays; not restated in the SL5 diff.",
+      "full_text": ""
+    },
+    {
+      "id": "IA-5",
+      "family": "IA",
+      "family_name": "Identification and Authentication",
+      "title": "Authenticator Management",
+      "stream": "",
+      "sl5_guidance": "Manage credentials and secrets across their lifecycle: strong initial authenticator content, protection from unauthorized disclosure, rotation and revocation, and prohibition of shared or static credentials for privileged access. Inherited from the NIST SP 800-53 high-security baseline that SL5 overlays; not restated in the SL5 diff.",
+      "full_text": ""
+    },
+    {
+      "id": "MP-6",
+      "family": "MP",
+      "family_name": "Media Protection",
+      "title": "Media Sanitization",
+      "stream": "",
+      "sl5_guidance": "Sanitize or destroy system media before disposal, release out of organizational control, or reuse, so residual data including model weights cannot be recovered from decommissioned or repurposed storage. Inherited from the NIST SP 800-53 high-security baseline that SL5 overlays; not restated in the SL5 diff.",
+      "full_text": ""
+    },
+    {
+      "id": "AU-9",
+      "family": "AU",
+      "family_name": "Audit and Accountability",
+      "title": "Protection of Audit Information",
+      "stream": "",
+      "sl5_guidance": "Protect audit information and audit logging tools from unauthorized access, modification, and deletion; alert on tampering and store audit records so they cannot be altered or suppressed by the activity they record. Inherited from the NIST SP 800-53 high-security baseline that SL5 overlays; not restated in the SL5 diff.",
+      "full_text": ""
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+run,nodes,leaves,rand_covered,rand_backed,rand_no_echo,beyond_rand,documented,plausible,speculative,quote_verif,residual_sets,min_controls
+claude-haiku-5.5_r1,170,101,29,17,29,3,12,54,103,0.5,1/86,14
+claude-sonnet-5.5_r1,179,116,32,18,32,4,30,45,103,0.857,4/96,14
+claude-sonnet-5.5_r2,179,117,32,20,32,5,29,44,105,0.753,3/100,14
+claude-sonnet-5.5_r3,185,120,35,21,35,5,27,45,112,0.707,2/101,13
+gpt-5.1_r1,492,288,31,28,31,8,27,185,279,0.893,21/174,15
+human,47,33,20,15,19,6,11,21,14,0.861,0/29,9

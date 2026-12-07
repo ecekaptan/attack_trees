@@ -1,0 +1,478 @@
+{
+  "H2": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H3": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H4": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#168",
+    "quote": "security vendors. Mandiant has previously provided such documentation for the Barracuda ESG",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "H5": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#66",
+    "quote": "is necessary to not alert the attacker (e.g., for intelligence purposes), then",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "H6": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#66",
+    "quote": "finds the threat actor’s access is limited to non-elevated permissions. i) Monitor",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "H7": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#145",
+    "quote": "their device, redirecting them to a fake Although effective detection and blocking",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H8": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#189",
+    "quote": "action. Defenders must adopt a proactive approach to cybersecurity, recognizing that zero-day",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "H9": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#154",
+    "quote": "reduce a volume of attacks. gain access to high-privilege accounts or trick (paraphrased)",
+    "reason": "mock",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "H10": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#176",
+    "quote": "that uses AI to recognize the application’s identity to its previous state.",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H11": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H12": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#33",
+    "quote": "Typhoon actors attempted to dump credentials through LSASS (see Appendix B for",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "H13": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#193",
+    "quote": "in these attacks since a tokens were valid support theme. These tenants (paraphrased)",
+    "reason": "mock",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "H14": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#193",
+    "quote": "the authentication app. A sense of urgency was create a new onmicrosoft.com (paraphrased)",
+    "reason": "mock",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "H15": {
+    "model_label": "documented",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#94",
+    "quote": "assets.  Create an accurate “as-operated” OT network map and identify OT (paraphrased)",
+    "reason": "mock",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "H16": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#206",
+    "quote": "more organizations moving to hybrid or cloud- then used the newly federated",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H17": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#184",
+    "quote": "federation compromise contracts, or compromise a non-human workload identity and create new",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H18": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#95",
+    "quote": "a resilience plan that addresses how to operate if you lose access",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "H19": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H20": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H21": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H22": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H23": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#26",
+    "quote": "help mitigate the impact of both common and less frequent initial intrusion",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "H24": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#227",
+    "quote": "political, social, or ideological views, are a as firewalls, load balancers, and",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H25": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "MSFT_DDR24#227",
+    "quote": "are the most common DDoS attacks in India January–June 2024: Gbps to",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H26": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H27": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "Mandiant_MTrends24#21",
+    "quote": "2023, potentially reflecting fewer new investigations related to the war in Ukraine",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "H28": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#21",
+    "quote": "of investigations. Government sector investigations declined from first to tied for fifth",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "H29": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_VoltTyphoon#83",
+    "quote": "necessary controls to prevent unauthorized cross-forest/domain traversal. • Harden federated authentication by",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "H30": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#133",
+    "quote": "Joint Task Force. (2018, December). Risk Management Framework for Information Systems and",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "H31": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#470",
+    "quote": "insider may not know they are participating in the disruption (i.e., an",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "H32": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#470",
+    "quote": "exposure of an organization’s IT infrastructure, systems, and data that causes unintended",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "H33": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_Insider#150",
+    "quote": "systems employ technology to track, control, and monitor facility access and the",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "H34": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_Insider#214",
+    "quote": "encourages their use. This chapter will discuss: • Threat detection and identification",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "H35": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "CISA_VoltTyphoon#46",
+    "quote": "information obtained from a file server in multiple zipped files [T1560] and",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A",
+    "source_url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"
+  },
+  "H36": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "CISA_Insider#150",
+    "quote": "monitor facility access and the physical movements of people. Cybersecurity and Infrastructure",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "CISA (2020), Insider Threat Mitigation Guide",
+    "source_url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"
+  },
+  "H37": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "MSFT_DDR24#231",
+    "quote": "pyramid of for a threat-informed strategy that enhances governance and accountability cybersecurity",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H38": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "MSFT_DDR24#231",
+    "quote": "of personal responsibility for ransomware, supply chain attacks, particularly in critical environments",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H39": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "MSFT_DDR24#60",
+    "quote": "IT sector to gain access to Kingdom rose up the ranks this",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H40": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "MSFT_DDR24#60",
+    "quote": "intelligence collection. The “Other” category comprised that they are both enabling Israel’s",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H41": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  },
+  "H42": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "MSFT_DDR24#342",
+    "quote": "human element: This initiative focuses on the ethical, social, and psychological aspects",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)",
+    "source_url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"
+  },
+  "H43": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#252",
+    "quote": "the fields of both computer science and cognitive science, coined the term",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "H44": {
+    "model_label": "documented",
+    "label": "documented",
+    "passage_id": "Mandiant_MTrends24#252",
+    "quote": "encompass machines that can learn like a human. While the artificial intelligence",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "H45": {
+    "model_label": "plausible",
+    "label": "plausible",
+    "passage_id": "Mandiant_MTrends24#252",
+    "quote": "fiction are still quite far off, AI is currently in a period",
+    "reason": "mock",
+    "verified": true,
+    "flag": "",
+    "source_title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)",
+    "source_url": "https://cloud.google.com/security/resources/m-trends"
+  },
+  "H46": {
+    "model_label": "plausible",
+    "label": "speculative",
+    "passage_id": "MSFT_DDR24#389",
+    "quote": "a social engineering approach, and execute multi-factor authentication toolbox are becoming other (paraphrased)",
+    "reason": "mock",
+    "verified": false,
+    "flag": "quote_not_found"
+  },
+  "H47": {
+    "model_label": "speculative",
+    "label": "speculative",
+    "passage_id": "",
+    "quote": "",
+    "reason": "mock",
+    "verified": false,
+    "flag": ""
+  }
+}

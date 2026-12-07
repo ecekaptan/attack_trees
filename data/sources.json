@@ -1,0 +1,14 @@
+{
+  "_note": "The fixed evidence corpus. Download each document into sources/ under the given file name, then run: python cli.py ingest. Add 3-8 more public sources the evidence agent can cite (e.g., joint government advisories, vendor security reports, court documents, reputable journalism on insider theft or hardware supply-chain compromise), each with its real URL. Only documents listed and present are used. Keep it public and defensive.",
+  "sources": [
+    {"id": "RAND2024", "file": "RAND_RRA2849-1.pdf", "title": "Nevo et al. (2024), Securing AI Model Weights, RAND RR-A2849-1", "url": "https://www.rand.org/pubs/research_reports/RRA2849-1.html"},
+    {"id": "SL5v01", "file": "SL5_standard_v0.1.pdf", "title": "Thiergart et al. (2026), SL5 Standard for AI Security v0.1", "url": "https://arxiv.org/abs/2605.08449"},
+
+    {"id": "CISA_VoltTyphoon", "file": "CISA_AA24-038A_VoltTyphoon.pdf", "title": "CISA/NSA/FBI et al. (2024), PRC State-Sponsored Actors Compromise and Maintain Persistent Access to U.S. Critical Infrastructure (Volt Typhoon), Joint Cybersecurity Advisory AA24-038A", "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa24-038a"},
+    {"id": "CISA_SolarWinds_SVR", "file": "CISA_SVR_SolarWinds_FactSheet.pdf", "title": "CISA (2021), Russian SVR Activities Related to SolarWinds Compromise, Fact Sheet (supply-chain compromise, advisory AA20-352A)", "url": "https://www.cisa.gov/sites/default/files/CISA_Fact_Sheet-Russian_SVR_Activities_Related_to_SolarWinds_Compromise_508C.pdf"},
+    {"id": "Mandiant_MTrends24", "file": "Mandiant_M-Trends_2024.pdf", "title": "Mandiant / Google Cloud (2024), M-Trends 2024 Special Report (initial access, zero-days, credential theft, dwell time)", "url": "https://cloud.google.com/security/resources/m-trends"},
+    {"id": "MSFT_DDR24", "file": "Microsoft_Digital_Defense_Report_2024.pdf", "title": "Microsoft (2024), Microsoft Digital Defense Report 2024: The Foundations and New Frontiers of Cybersecurity (nation-state and identity attacks)", "url": "https://www.microsoft.com/security/business/microsoft-digital-defense-report"},
+    {"id": "DOJ_Ding", "file": "DOJ_Ding_economic_espionage.html", "title": "U.S. Department of Justice (2026), Former Google Engineer (Linwei Ding) Found Guilty of Economic Espionage and Theft of Confidential AI Technology", "url": "https://www.justice.gov/opa/pr/former-google-engineer-found-guilty-economic-espionage-and-theft-confidential-ai-technology"},
+    {"id": "CISA_Insider", "file": "CISA_Insider_Threat_Mitigation_Guide.pdf", "title": "CISA (2020), Insider Threat Mitigation Guide", "url": "https://www.cisa.gov/resources-tools/resources/insider-threat-mitigation-guide"}
+  ]
+}

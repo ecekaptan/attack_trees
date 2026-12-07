@@ -1,0 +1,64 @@
+{
+  "attack_sets": 29,
+  "residual_attack_sets": 0,
+  "root_reachable_with_sl5": false,
+  "residual_examples": [],
+  "leaves_without_any_control": [],
+  "control_importance": [
+    {
+      "control_id": "IA-2",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SC-13",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SC-7",
+      "attack_sets_opened_if_removed": 1
+    },
+    {
+      "control_id": "SC-7(10)",
+      "attack_sets_opened_if_removed": 1
+    }
+  ],
+  "greedy_min_control_set": [
+    {
+      "control_id": "AC-3(2)",
+      "newly_blocked": 9
+    },
+    {
+      "control_id": "CM-7(5)",
+      "newly_blocked": 6
+    },
+    {
+      "control_id": "SC-7",
+      "newly_blocked": 4
+    },
+    {
+      "control_id": "IA-2",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "PE-2(3)",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SA-4",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SC-13",
+      "newly_blocked": 2
+    },
+    {
+      "control_id": "SC-7(10)",
+      "newly_blocked": 1
+    },
+    {
+      "control_id": "SC-7(21)",
+      "newly_blocked": 1
+    }
+  ],
+  "branches_still_reachable": []
+}
